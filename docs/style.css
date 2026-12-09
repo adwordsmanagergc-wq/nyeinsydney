@@ -515,3 +515,32 @@ p{margin:0 0 1em;text-wrap:pretty}
 .ev.is-prio{border-color:rgba(227,172,76,.7);background:linear-gradient(180deg,rgba(227,172,76,.08),transparent 40%),var(--ink-1)}
 .ev-prio{color:var(--on-gold);background:var(--gold);padding:0 8px;border-radius:var(--r-pill)}
 @media (max-width:900px){.prio{grid-template-columns:1fr}.pr-0{grid-row:auto;min-height:520px}.pr{min-height:420px}}
+
+/* Quick listing form in hero */
+.hero-cd{margin-top:28px;max-width:440px}
+.hero--form .hero-grid{align-items:center}
+.hero--form .hero-aside{width:min(440px,100%)}
+.qf{grid-template-columns:1fr 1fr;gap:12px;padding:clamp(18px,2.4vw,26px);background:rgba(8,10,16,.72);border-color:var(--line-2);backdrop-filter:blur(16px) saturate(1.1)}
+.qf .fld label{font-size:.8rem;margin-bottom:5px}
+.qf .fld input{min-height:44px;padding:9px 12px}
+.qf-head{grid-column:1/-1}
+.qf-title{font:600 1.25rem/1.2 var(--f-d,inherit);color:var(--bone);margin:0 0 4px}
+.qf-sub{font-size:.85rem;color:var(--mute);margin:0}
+.qf-pkg{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:10px;border:0;padding:0;margin:0;min-width:0}
+.qf-pkg legend{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.qf-opt{position:relative;cursor:pointer}
+.qf-opt input{position:absolute;opacity:0;inset:0}
+.qf-opt span{display:grid;grid-template-columns:auto 1fr;align-items:baseline;column-gap:6px;padding:12px 14px;border:1px solid var(--line-2);border-radius:var(--r-s);background:var(--ink);transition:border-color .2s,background .2s}
+.qf-opt b{font:500 1.6rem/1 var(--f-m);color:var(--bone);letter-spacing:-.03em}
+.qf-opt small{font-size:.75rem;color:var(--mute)}
+.qf-opt em{grid-column:1/-1;font-style:normal;font-size:.8rem;color:var(--text);margin-top:6px}
+.qf-opt:hover span{border-color:rgba(242,234,217,.35)}
+.qf-opt input:checked+span{border-color:var(--gold);background:rgba(227,172,76,.1)}
+.qf-opt input:checked+span b{color:var(--gold)}
+.qf-opt input:focus-visible+span{outline:2px solid var(--gold);outline-offset:2px}
+.qf .send-hint{font-size:.8rem}
+.qf .send-choice{gap:8px}
+.qf .send-choice .btn{flex:1 1 150px;min-height:46px;padding-inline:14px;font-size:.92rem}
+.qf .form-status{margin-top:8px;font-size:.85rem;min-height:0}
+@media (max-width:900px){.hero--form .hero-aside{width:100%}}
+@media (max-width:420px){.qf{grid-template-columns:1fr}.qf-opt span{padding:10px 12px}.qf-opt b{font-size:1.3rem}}

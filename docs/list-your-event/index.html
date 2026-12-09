@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
 
-<link rel="stylesheet" href="/style.css?v=2bf76cb125">
+<link rel="stylesheet" href="/style.css?v=4933020407">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": "Service",
@@ -151,14 +151,26 @@
 <main id="main">
 <div class="nav-sentinel" aria-hidden="true"></div>
 
-<section class="hero hero--page" data-hero style="--pos:50% 35%">
+<section class="hero hero--page hero--form" data-hero style="--pos:50% 35%">
 <div class="hero-media"><img class="hero-img" src="/img/bridge-opera-house-2008-1920.webp" srcset="/img/bridge-opera-house-2008-960.webp 960w, /img/bridge-opera-house-2008-1920.webp 1920w" sizes="100vw" width="1920" height="1190" alt="A crowd watching gold fireworks over the Sydney Harbour Bridge and Opera House" fetchpriority="high" loading="eager"></div>
 <canvas class="fx" data-fireworks aria-hidden="true"></canvas>
 <div class="hero-shade" aria-hidden="true"></div>
 <div class="wrap hero-grid">
 <div class="hero-copy"><nav class="crumbs reveal" aria-label="Breadcrumb"><a href="/">Home</a> / <span aria-current="page">List your event</span></nav><h1><span class="w"><span style="--i:0">List</span></span> <span class="w"><span style="--i:1">your</span></span> <span class="w"><span style="--i:2">New</span></span> <span class="w"><span style="--i:3">Year&#x27;s</span></span> <span class="w"><span style="--i:4">Eve</span></span> <span class="w"><span style="--i:5">event</span></span></h1><p class="hero-sub reveal" style="--i:6">631,960 searches for NYE in Sydney last December. Be the event they find.</p>
-<div class="hero-ctas reveal" style="--i:7"><a class="btn btn-gold" href="#form">List your event <i class="ph ph-arrow-right" aria-hidden="true"></i></a><a class="btn btn-ghost" href="#season">See the season</a></div></div>
-<div class="hero-aside reveal" style="--i:8"><div class="cd cd--md"><div class="cd-row" data-countdown role="timer" aria-label="Countdown to midnight, New Year's Eve 2026 in Sydney"><div class="cd-u"><span class="cd-n" data-u="d">00</span><span class="cd-l">days</span></div><div class="cd-u"><span class="cd-n" data-u="h">00</span><span class="cd-l">hrs</span></div><div class="cd-u"><span class="cd-n" data-u="m">00</span><span class="cd-l">min</span></div><div class="cd-u"><span class="cd-n" data-u="s">00</span><span class="cd-l">sec</span></div></div><p class="cd-cap">left to sell this season</p></div><p class="cd-deadline"><i class="ph ph-clock" aria-hidden="true"></i> Midnight AEDT, Thursday 31 December 2026</p></div>
+<div class="hero-ctas reveal" style="--i:7"><a class="btn btn-gold" href="#form">List your event <i class="ph ph-arrow-right" aria-hidden="true"></i></a><a class="btn btn-ghost" href="#season">See the season</a></div><div class="hero-cd"><div class="cd cd--md"><div class="cd-row" data-countdown role="timer" aria-label="Countdown to midnight, New Year's Eve 2026 in Sydney"><div class="cd-u"><span class="cd-n" data-u="d">00</span><span class="cd-l">days</span></div><div class="cd-u"><span class="cd-n" data-u="h">00</span><span class="cd-l">hrs</span></div><div class="cd-u"><span class="cd-n" data-u="m">00</span><span class="cd-l">min</span></div><div class="cd-u"><span class="cd-n" data-u="s">00</span><span class="cd-l">sec</span></div></div><p class="cd-cap">left to sell this season</p></div><p class="cd-deadline"><i class="ph ph-clock" aria-hidden="true"></i> Midnight AEDT, Thursday 31 December 2026</p></div></div>
+<div class="hero-aside reveal" style="--i:8"><form class="listing qf" id="form" data-endpoint="https://formsubmit.co/ajax/aj@metatapdigital.com" data-payment="https://buy.stripe.com/YOUR_PAYMENT_LINK" data-email="aj@metatapdigital.com">
+<div class="qf-head"><p class="qf-title">Choose your package</p><p class="qf-sub">No commission. Live within one business day.</p></div>
+<fieldset class="qf-pkg"><legend>Package</legend><label class="qf-opt"><input type="radio" name="package" value="Standard listing, $450 + GST" checked><span><b>$450</b><small>+ GST</small><em>Standard listing</em></span></label><label class="qf-opt qf-top6"><input type="radio" name="package" value="Top 6 featured, $1,950 + GST"><span><b>$1,950</b><small>+ GST</small><em>Top 6 featured</em></span></label></fieldset>
+<div class="fld full"><label for="form-url">Event URL *</label><input id="form-url" name="event_url" type="url" required placeholder="https://"></div>
+<div class="fld full"><label for="form-co">Company name *</label><input id="form-co" name="company" required autocomplete="organization"></div>
+<div class="fld full"><label for="form-contact">Contact name *</label><input id="form-contact" name="contact_name" required autocomplete="name"></div>
+<div class="fld"><label for="form-email">Email *</label><input id="form-email" name="email" type="email" required autocomplete="email"></div>
+<div class="fld"><label for="form-phone">Phone *</label><input id="form-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<input type="hidden" name="_subject" value="New NYE in Sydney listing request">
+<input type="hidden" name="_template" value="table"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="fld full"><button class="btn btn-gold" type="submit">Send my listing request <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
+<p class="form-status" aria-live="polite"></p></div>
+</form></div>
 </div></section>
 <section class="sec" id="season"><div class="wrap">
 <div class="sec-head split"><h2 class="reveal">Sydney books New Year's Eve in three months</h2>
@@ -202,29 +214,6 @@
 </div>
 </div>
 </div></section>
-<section class="sec" id="form"><div class="wrap form-wrap">
-<div class="sec-head"><h2 class="reveal">Your event details</h2><p class="reveal" style="--i:1">Fill this in and we'll email you a $450 + GST invoice (or $1,950 + GST for Top 6) within one business day. Your page goes live once it's paid.</p></div>
-<form class="listing reveal" data-endpoint="https://formsubmit.co/ajax/aj@metatapdigital.com" data-payment="https://buy.stripe.com/YOUR_PAYMENT_LINK" data-email="aj@metatapdigital.com">
-<div class="fld"><label for="f-name">Event name *</label><input id="f-name" name="event_name" required></div>
-<div class="fld"><label for="f-venue">Venue *</label><input id="f-venue" name="venue" required></div>
-<div class="fld"><label for="f-suburb">Suburb *</label><input id="f-suburb" name="suburb" required></div>
-<div class="fld"><label for="f-cat">Type *</label><select id="f-cat" name="category" required><option value="party">Parties</option><option value="dining">Dinners</option><option value="fine-dining">Fine dining</option><option value="cruise">Cruises</option><option value="rooftop">Rooftops</option><option value="harbour">Harbourfront</option><option value="family">Family-friendly</option><option value="vantage">Ticketed vantage points</option><option value="beach">Beach</option></select></div>
-<div class="fld"><label for="f-price">Price from (AUD pp)</label><input id="f-price" name="price_from" inputmode="decimal" placeholder="249"></div>
-<div class="fld"><label for="f-time">Times</label><input id="f-time" name="times" placeholder="7pm to 1am"></div>
-<div class="fld"><label for="f-fw">Fireworks view</label><select id="f-fw" name="fireworks"><option>Both 9pm and midnight</option><option>Midnight only</option><option>9pm only</option><option>Partial or nearby</option><option>No view</option></select></div>
-<div class="fld"><label for="f-age">Age</label><select id="f-age" name="age"><option>18+</option><option>All ages</option><option>Family-friendly</option></select></div>
-<div class="fld full"><label for="f-url">Booking URL *</label><input id="f-url" name="booking_url" type="url" required placeholder="https://"></div>
-<div class="fld full"><label for="f-desc">Description and inclusions *</label><textarea id="f-desc" name="description" required placeholder="Food, drinks, DJs, views. What makes your night special?"></textarea></div>
-<div class="fld"><label for="f-contact">Contact name *</label><input id="f-contact" name="contact_name" required></div>
-<div class="fld"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required></div>
-<div class="fld"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel"></div>
-<div class="fld"><label for="f-abn">Business or ABN</label><input id="f-abn" name="business"></div>
-<div class="fld full"><label for="f-pkg">Package *</label><select id="f-pkg" name="package" required><option>Standard listing, $450 + GST</option><option>Top 6 featured, $1,950 + GST</option></select></div>
-<input type="hidden" name="_subject" value="New NYE in Sydney listing request">
-<input type="hidden" name="_template" value="table"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="fld full"><button class="btn btn-gold" type="submit">Send my listing request <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
-<p class="form-status" aria-live="polite"></p></div>
-</form></div></section>
 <section class="sec" id="faq"><div class="wrap faq-grid">
 <div class="faq-side"><h2 class="reveal">Listing questions</h2><p class="reveal" style="--i:1">Everything venues ask before they list.</p></div>
 <div class="faq"><details class="reveal" style="--i:0"><summary>What do I get for $450 + GST?<i class="ph ph-plus" aria-hidden="true"></i></summary><div class="ans"><p>A dedicated event page built for search, with Google Event structured data. You also get a listing in our main directory and the matching category pages (dinners, cruises, parties, family), a direct link to your own booking page, and edits until 31 December.</p></div></details><details class="reveal" style="--i:1"><summary>What is the Top 6 package?<i class="ph ph-plus" aria-hidden="true"></i></summary><div class="ans"><p>For $1,950 + GST your event takes one of only six featured spots at the top of the home page and the directory, with a Featured badge, top placement on its category pages and everything in the standard listing. Spots are first come, first served.</p></div></details><details class="reveal" style="--i:2"><summary>Why should I list now rather than in December?<i class="ph ph-plus" aria-hidden="true"></i></summary><div class="ans"><p>Last season, searches for NYE in Sydney went from 87,930 in November to 631,960 in December (Google Ads Keyword Planner). Listing early means your page is live and indexed by Google for the whole season, not just the last-minute rush. New pages can take days or weeks to rank, so the earlier you're in, the more of the season you capture. It's the same $450 + GST whenever you list.</p></div></details><details class="reveal" style="--i:3"><summary>Do you take commission on bookings?<i class="ph ph-plus" aria-hidden="true"></i></summary><div class="ans"><p>No. Guests book directly with you through your own link, and you keep 100% of every ticket.</p></div></details><details class="reveal" style="--i:4"><summary>How long does my listing stay live?<i class="ph ph-plus" aria-hidden="true"></i></summary><div class="ans"><p>Your listing stays live until New Year's Day 2027, then rolls into our archive. Previous listers get first right to renew for next year.</p></div></details><details class="reveal" style="--i:5"><summary>How fast will my listing go live?<i class="ph ph-plus" aria-hidden="true"></i></summary><div class="ans"><p>Usually within one business day of payment. We'll email you the link.</p></div></details><details class="reveal" style="--i:0"><summary>Can I update prices or details?<i class="ph ph-plus" aria-hidden="true"></i></summary><div class="ans"><p>Yes. Email us any changes (sold-out tiers, price releases, new acts) and we'll update your page.</p></div></details></div></div></section>
@@ -250,6 +239,6 @@
 <p class="fine credits">Photography via Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Sydney_Harbour_fireworks_and_smoke_2023.jpg" rel="noopener" target="_blank">Photo: Dicklyon</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license" target="_blank">CC BY-SA 4.0</a>), resized. <a href="https://commons.wikimedia.org/wiki/File:Sydney_welcomes_2025.jpg" rel="noopener" target="_blank">Photo: Dicklyon</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license" target="_blank">CC BY-SA 4.0</a>), resized. <a href="https://commons.wikimedia.org/wiki/File:Sydney_habour_bridge_%26_opera_house_fireworks_new_year_eve_2008.jpg" rel="noopener" target="_blank">Photo: Linh_rOm</a> (<a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener license" target="_blank">CC BY 2.0</a>), resized. <a href="https://commons.wikimedia.org/wiki/File:NYE2014_-_Sydney_Harbour.JPG" rel="noopener" target="_blank">Photo: Ian Rose</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license" target="_blank">CC BY-SA 4.0</a>), resized.</p>
 </div></footer>
 <div class="grain" aria-hidden="true"></div>
-<script src="/main.js?v=91525462b7" defer></script>
+<script src="/main.js?v=d0465dbdb1" defer></script>
 </body>
 </html>

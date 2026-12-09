@@ -288,8 +288,7 @@
   }
 
   // ---------- Listing form: email the details, then go to payment if configured ----------
-  var form = $("form.listing");
-  if (form) {
+  document.querySelectorAll("form.listing").forEach(function (form) {
     form.addEventListener("submit", function (e) {
       e.preventDefault();
       var endpoint = form.dataset.endpoint, pay = form.dataset.payment, status = $(".form-status", form), btn = $("button[type=submit]", form);
@@ -308,7 +307,7 @@
         })
         .catch(function () { status.textContent = "Something went wrong. Please email us at " + form.dataset.email; btn.disabled = false; });
     });
-  }
+  });
 })();
 
 // ---------- Floating WhatsApp + email contact, and email/WhatsApp choice on the listing form ----------
@@ -366,8 +365,8 @@
   });
 
   // Listing form: let buyers choose email or WhatsApp
-  var lf = document.querySelector("form.listing");
-  if (lf) {
+  var LABELS = { event_url: "Event URL", company: "Company", contact_name: "Contact", email: "Email", phone: "Phone", package: "Package" };
+  document.querySelectorAll("form.listing").forEach(function (lf) {
     var sub = lf.querySelector("button[type=submit]");
     if (sub) {
       var paid = /payment/i.test(sub.textContent);
@@ -377,7 +376,7 @@
       wa.innerHTML = WA_ICON + "<span>Send by WhatsApp</span>";
       var row = document.createElement("div"); row.className = "send-choice";
       var hint = document.createElement("p"); hint.className = "muted send-hint";
-      hint.textContent = "Choose how to send your listing: email, or WhatsApp us on +61 488 898 835.";
+      hint.textContent = "Send by email, or WhatsApp us on +61 488 898 835.";
       sub.parentNode.insertBefore(hint, sub);
       sub.parentNode.insertBefore(row, sub);
       row.appendChild(sub); row.appendChild(wa);
@@ -387,12 +386,12 @@
         var lines = ["Hi, I'd like to list my event on " + SITE + ".", ""];
         Array.from(new FormData(lf).entries()).forEach(function (p) {
           if (skip[p[0]] || !String(p[1]).trim()) return;
-          var k = p[0].replace(/_/g, " "); lines.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + p[1]);
+          var k = LABELS[p[0]] || p[0].replace(/_/g, " "); lines.push(k.charAt(0).toUpperCase() + k.slice(1) + ": " + p[1]);
         });
         window.open(waLink(lines.join("\n")), "_blank", "noopener");
         var st = lf.querySelector(".form-status");
         if (st) st.textContent = "WhatsApp should open with your details filled in. Press send and we'll reply with your invoice.";
       });
     }
-  }
+  });
 })();

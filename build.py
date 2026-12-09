@@ -531,6 +531,30 @@ def vantage_teaser():
 </div></section>"""
 
 
+def quick_form(fid, heading, prices=False):
+    """Short listing form: event URL, company, contact, email, phone. Sends by email or WhatsApp."""
+    pkg = (f'<fieldset class="qf-pkg"><legend>Package</legend>'
+           f'<label class="qf-opt"><input type="radio" name="package" value="Standard listing, ${P} + GST" checked>'
+           f'<span><b>${P}</b><small>+ GST</small><em>Standard listing</em></span></label>'
+           f'<label class="qf-opt qf-top6"><input type="radio" name="package" value="Top 6 featured, ${T6} + GST">'
+           f'<span><b>${T6}</b><small>+ GST</small><em>Top 6 featured</em></span></label></fieldset>')
+    sub = (f'No commission. Live within one business day.' if prices
+           else f'From ${P} + GST. No commission. Live within one business day.')
+    return f"""<form class="listing qf" id="{fid}" data-endpoint="{CONFIG['form_endpoint']}" data-payment="{CONFIG['payment_link']}" data-email="{CONFIG['contact_email']}">
+<div class="qf-head"><p class="qf-title">{heading}</p><p class="qf-sub">{sub}</p></div>
+{pkg}
+<div class="fld full"><label for="{fid}-url">Event URL *</label><input id="{fid}-url" name="event_url" type="url" required placeholder="https://"></div>
+<div class="fld full"><label for="{fid}-co">Company name *</label><input id="{fid}-co" name="company" required autocomplete="organization"></div>
+<div class="fld full"><label for="{fid}-contact">Contact name *</label><input id="{fid}-contact" name="contact_name" required autocomplete="name"></div>
+<div class="fld"><label for="{fid}-email">Email *</label><input id="{fid}-email" name="email" type="email" required autocomplete="email"></div>
+<div class="fld"><label for="{fid}-phone">Phone *</label><input id="{fid}-phone" name="phone" type="tel" required autocomplete="tel"></div>
+<input type="hidden" name="_subject" value="New NYE in Sydney listing request">
+<input type="hidden" name="_template" value="table"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="fld full"><button class="btn btn-gold" type="submit">Send my listing request {ARROW}</button>
+<p class="form-status" aria-live="polite"></p></div>
+</form>"""
+
+
 def page_home():
     prio = [e for e in EVENTS if e.get("priority")]
     featured = [e for e in EVENTS if e.get("featured") and not e.get("priority")]
@@ -540,8 +564,8 @@ def page_home():
     h1 = words("NYE in Sydney", start=0) + " " + words(str(Y), accent={str(Y)}, start=3)
     body = f"""
 {hero("fleet", h1, f"NYE in Sydney, sorted: {n} dinners, cruises, parties and vantage points for Sydney New Year's Eve. Compare and book direct.",
-      f'<a class="btn btn-gold" href="#directory">Browse events {ARROW}</a><a class="btn btn-ghost" href="/sydney-fireworks-vantage-points/">Vantage points</a>',
-      aside=countdown("lg") + deadline(), pos="60% 40%")}
+      f'<a class="btn btn-gold" href="#directory">Browse events {ARROW}</a><a class="btn btn-ghost" href="/sydney-fireworks-vantage-points/">Vantage points</a></div><div class="hero-cd">' + countdown("md") + deadline(),
+      aside=quick_form("hero-list", "List your NYE event"), kind="full hero--form", pos="60% 40%")}
 {marquee()}
 {priority_spotlight(prio)}
 {featured_rail(featured)}
@@ -831,8 +855,8 @@ def page_list():
     h1 = words("List your New Year's Eve event")
     body = f"""
 {hero("bridge", h1, "631,960 searches for NYE in Sydney last December. Be the event they find.",
-      f'<a class="btn btn-gold" href="#form">List your event {ARROW}</a><a class="btn btn-ghost" href="#season">See the season</a>',
-      aside=countdown("md", "left to sell this season") + deadline(), kind="page", pos="50% 35%",
+      f'<a class="btn btn-gold" href="#form">List your event {ARROW}</a><a class="btn btn-ghost" href="#season">See the season</a></div><div class="hero-cd">' + countdown("md", "left to sell this season") + deadline(),
+      aside=quick_form("form", "Choose your package", prices=True), kind="page hero--form", pos="50% 35%",
       crumbs=crumb_html(("Home", "/"), ("List your event", "/list-your-event/")))}
 {season_section()}
 <section class="sec"><div class="wrap offer">
@@ -868,29 +892,6 @@ def page_list():
 </div>
 </div>
 </div></section>
-<section class="sec" id="form"><div class="wrap form-wrap">
-<div class="sec-head"><h2 class="reveal">Your event details</h2><p class="reveal" style="--i:1">{form_sub}</p></div>
-<form class="listing reveal" data-endpoint="{CONFIG['form_endpoint']}" data-payment="{CONFIG['payment_link']}" data-email="{CONFIG['contact_email']}">
-<div class="fld"><label for="f-name">Event name *</label><input id="f-name" name="event_name" required></div>
-<div class="fld"><label for="f-venue">Venue *</label><input id="f-venue" name="venue" required></div>
-<div class="fld"><label for="f-suburb">Suburb *</label><input id="f-suburb" name="suburb" required></div>
-<div class="fld"><label for="f-cat">Type *</label><select id="f-cat" name="category" required>{cats}</select></div>
-<div class="fld"><label for="f-price">Price from (AUD pp)</label><input id="f-price" name="price_from" inputmode="decimal" placeholder="249"></div>
-<div class="fld"><label for="f-time">Times</label><input id="f-time" name="times" placeholder="7pm to 1am"></div>
-<div class="fld"><label for="f-fw">Fireworks view</label><select id="f-fw" name="fireworks"><option>Both 9pm and midnight</option><option>Midnight only</option><option>9pm only</option><option>Partial or nearby</option><option>No view</option></select></div>
-<div class="fld"><label for="f-age">Age</label><select id="f-age" name="age"><option>18+</option><option>All ages</option><option>Family-friendly</option></select></div>
-<div class="fld full"><label for="f-url">Booking URL *</label><input id="f-url" name="booking_url" type="url" required placeholder="https://"></div>
-<div class="fld full"><label for="f-desc">Description and inclusions *</label><textarea id="f-desc" name="description" required placeholder="Food, drinks, DJs, views. What makes your night special?"></textarea></div>
-<div class="fld"><label for="f-contact">Contact name *</label><input id="f-contact" name="contact_name" required></div>
-<div class="fld"><label for="f-email">Email *</label><input id="f-email" name="email" type="email" required></div>
-<div class="fld"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel"></div>
-<div class="fld"><label for="f-abn">Business or ABN</label><input id="f-abn" name="business"></div>
-<div class="fld full"><label for="f-pkg">Package *</label><select id="f-pkg" name="package" required><option>Standard listing, ${P} + GST</option><option>Top 6 featured, ${T6} + GST</option></select></div>
-<input type="hidden" name="_subject" value="New NYE in Sydney listing request">
-<input type="hidden" name="_template" value="table"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="fld full"><button class="btn btn-gold" type="submit">{submit_label} {ARROW}</button>
-<p class="form-status" aria-live="polite"></p></div>
-</form></div></section>
 {faq_block(faq, "Listing questions", "Everything venues ask before they list.")}"""
     service = {
         "@context": "https://schema.org", "@type": "Service", "name": f"NYE {Y} event listing",
