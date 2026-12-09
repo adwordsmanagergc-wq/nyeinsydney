@@ -5098,5 +5098,30 @@
     "url": "https://www.eventbrite.com.au/e/the-island-sydney-new-years-eve-tickets-1985878415800",
     "featured": false,
     "blurb": "A party on a floating platform moored a few hundred metres from the Opera House. Guests reach it by water taxi from Elizabeth Bay."
+  },
+  {
+    "slug": "observer-hotel-nye",
+    "name": "New Year's Eve at The Observer Hotel",
+    "venue": "The Observer Hotel, 69 George St",
+    "suburb": "The Rocks",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 295,
+    "price_text": "Early bird $295 (first 50 tickets), then $345 per person; Level One exclusive hire for up to 40 guests on enquiry",
+    "time": "6pm to 2am (food and drinks package 7pm to 10pm)",
+    "includes": [
+      "Spritz on arrival",
+      "Sparkling, wine, beer and soft drinks 7pm to 10pm",
+      "Roaming canapés including Sydney rock oysters and wagyu sliders",
+      "DJ and dance floor until 1:30am"
+    ],
+    "fireworks": "Harbour Bridge view from George Street",
+    "age": "18+ (photo ID required)",
+    "url": "https://bookings.nowbookit.com/?accountid=41fb4e19-218e-47dd-a306-442ab2dc5408&venueid=14918&colors=hex,000000&font=PT%20Serif&date=2026-12-31&serviceids=event_TFH79CV5I1DUH_1794217502825",
+    "featured": false,
+    "blurb": "The Observer Hotel's first New Year's Eve, a ticketed night in The Rocks with a three-hour food and drinks package and a DJ until 1:30am. Step onto George Street for a front-row view of the Harbour Bridge fireworks, and keep your booking confirmation handy to get through The Rocks checkpoints."
   }
 ]
