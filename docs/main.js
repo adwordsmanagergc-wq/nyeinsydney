@@ -395,3 +395,17 @@
     }
   });
 })();
+
+// ---------- Listing pop-up (home hero button) ----------
+(function () {
+  var dlg = document.getElementById("list-modal");
+  if (!dlg || typeof dlg.showModal !== "function") return;
+  var opener = null;
+  document.querySelectorAll("[data-open-list]").forEach(function (b) {
+    b.addEventListener("click", function () { opener = b; dlg.showModal(); var f = dlg.querySelector("input[type=url]"); if (f) f.focus(); });
+  });
+  var close = function () { dlg.close(); };
+  dlg.querySelector("[data-close-list]").addEventListener("click", close);
+  dlg.addEventListener("click", function (e) { if (e.target === dlg) close(); });
+  dlg.addEventListener("close", function () { if (opener) opener.focus(); });
+})();

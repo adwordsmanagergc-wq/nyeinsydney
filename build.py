@@ -541,7 +541,7 @@ def quick_form(fid, heading, prices=False):
     sub = (f'No commission. Live within one business day.' if prices
            else f'From ${P} + GST. No commission. Live within one business day.')
     return f"""<form class="listing qf" id="{fid}" data-endpoint="{CONFIG['form_endpoint']}" data-payment="{CONFIG['payment_link']}" data-email="{CONFIG['contact_email']}">
-<div class="qf-head"><p class="qf-title">{heading}</p><p class="qf-sub">{sub}</p></div>
+<div class="qf-head"><p class="qf-title" id="{fid}-title">{heading}</p><p class="qf-sub">{sub}</p></div>
 {pkg}
 <div class="fld full"><label for="{fid}-url">Event URL *</label><input id="{fid}-url" name="event_url" type="url" required placeholder="https://"></div>
 <div class="fld full"><label for="{fid}-co">Company name *</label><input id="{fid}-co" name="company" required autocomplete="organization"></div>
@@ -564,8 +564,13 @@ def page_home():
     h1 = words("NYE in Sydney", start=0) + " " + words(str(Y), accent={str(Y)}, start=3)
     body = f"""
 {hero("fleet", h1, f"NYE in Sydney, sorted: {n} dinners, cruises, parties and vantage points for Sydney New Year's Eve. Compare and book direct.",
-      f'<a class="btn btn-gold" href="#directory">Browse events {ARROW}</a><a class="btn btn-ghost" href="/sydney-fireworks-vantage-points/">Vantage points</a></div><div class="hero-cd">' + countdown("md") + deadline(),
-      aside=quick_form("hero-list", "List your NYE event"), kind="full hero--form", pos="60% 40%")}
+      f'<a class="btn btn-gold" href="#directory">Browse events {ARROW}</a><a class="btn btn-ghost" href="/sydney-fireworks-vantage-points/">Vantage points</a></div>'
+      f'<div><button type="button" class="list-pill" data-open-list>{icon("megaphone-simple")}<span>List your event <b>from ${P} + GST</b></span></button>',
+      aside=countdown("lg") + deadline(), pos="60% 40%")}
+<dialog class="list-modal" id="list-modal" aria-labelledby="hero-list-title">
+<button type="button" class="list-close" data-close-list aria-label="Close">&times;</button>
+{quick_form("hero-list", "List your NYE event")}
+</dialog>
 {marquee()}
 {priority_spotlight(prio)}
 {featured_rail(featured)}

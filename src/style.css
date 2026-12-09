@@ -544,3 +544,15 @@ p{margin:0 0 1em;text-wrap:pretty}
 .qf .form-status{margin-top:8px;font-size:.85rem;min-height:0}
 @media (max-width:900px){.hero--form .hero-aside{width:100%}}
 @media (max-width:420px){.qf{grid-template-columns:1fr}.qf-opt span{padding:10px 12px}.qf-opt b{font-size:1.3rem}}
+.list-pill{display:inline-flex;align-items:center;gap:10px;margin-top:18px;padding:9px 16px;border-radius:999px;border:1px solid rgba(227,172,76,.45);background:rgba(8,10,16,.45);color:var(--text);font:inherit;font-size:.9rem;cursor:pointer;backdrop-filter:blur(10px);transition:border-color .2s,background .2s}
+.list-pill b{color:var(--gold);font-weight:600}
+.list-pill .ph{color:var(--gold);font-size:1.05rem}
+.list-pill:hover{border-color:var(--gold);background:rgba(227,172,76,.12)}
+.list-pill:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.list-modal{width:min(460px,calc(100vw - 32px));max-height:calc(100dvh - 32px);padding:0;border:0;background:transparent;color:inherit;overflow:auto}
+.list-modal::backdrop{background:rgba(4,5,9,.72);backdrop-filter:blur(4px)}
+.list-modal .qf{background:var(--ink-1);backdrop-filter:none}
+.list-close{position:absolute;top:10px;right:12px;z-index:1;width:36px;height:36px;border-radius:50%;border:1px solid var(--line-2);background:var(--ink);color:var(--bone);font-size:1.3rem;line-height:1;cursor:pointer}
+.list-modal .qf-head{padding-right:40px}
+.list-modal[open]{animation:pop .25s var(--ease-out)}
+@keyframes pop{from{opacity:0;transform:translateY(12px) scale(.98)}to{opacity:1;transform:none}}

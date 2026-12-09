@@ -19,7 +19,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css">
 <link rel="preload" as="image" href="/img/fleet-steps-2023-1920.webp" imagesrcset="/img/fleet-steps-2023-960.webp 960w, /img/fleet-steps-2023-1920.webp 1920w" imagesizes="100vw">
-<link rel="stylesheet" href="/style.css?v=4933020407">
+<link rel="stylesheet" href="/style.css?v=83f7f9a1cb">
 <script type="application/ld+json">{
  "@context": "https://schema.org",
  "@type": "WebSite",
@@ -1358,15 +1358,19 @@
 <main id="main">
 <div class="nav-sentinel" aria-hidden="true"></div>
 
-<section class="hero hero--full hero--form" data-hero style="--pos:60% 40%">
+<section class="hero hero--full" data-hero style="--pos:60% 40%">
 <div class="hero-media"><img class="hero-img" src="/img/fleet-steps-2023-1920.webp" srcset="/img/fleet-steps-2023-960.webp 960w, /img/fleet-steps-2023-1920.webp 1920w" sizes="100vw" width="1920" height="1260" alt="Midnight fireworks and smoke over Sydney Harbour, with the Opera House lit up and boats on the water" fetchpriority="high" loading="eager"></div>
 <canvas class="fx" data-fireworks aria-hidden="true"></canvas>
 <div class="hero-shade" aria-hidden="true"></div>
 <div class="wrap hero-grid">
 <div class="hero-copy"><h1><span class="w"><span style="--i:0">NYE</span></span> <span class="w"><span style="--i:1">in</span></span> <span class="w"><span style="--i:2">Sydney</span></span> <span class="w"><span class="accent" style="--i:3">2026</span></span></h1><p class="hero-sub reveal" style="--i:6">NYE in Sydney, sorted: 201 dinners, cruises, parties and vantage points for Sydney New Year's Eve. Compare and book direct.</p>
-<div class="hero-ctas reveal" style="--i:7"><a class="btn btn-gold" href="#directory">Browse events <i class="ph ph-arrow-right" aria-hidden="true"></i></a><a class="btn btn-ghost" href="/sydney-fireworks-vantage-points/">Vantage points</a></div><div class="hero-cd"><div class="cd cd--md"><div class="cd-row" data-countdown role="timer" aria-label="Countdown to midnight, New Year's Eve 2026 in Sydney"><div class="cd-u"><span class="cd-n" data-u="d">00</span><span class="cd-l">days</span></div><div class="cd-u"><span class="cd-n" data-u="h">00</span><span class="cd-l">hrs</span></div><div class="cd-u"><span class="cd-n" data-u="m">00</span><span class="cd-l">min</span></div><div class="cd-u"><span class="cd-n" data-u="s">00</span><span class="cd-l">sec</span></div></div></div><p class="cd-deadline"><i class="ph ph-clock" aria-hidden="true"></i> Midnight AEDT, Thursday 31 December 2026</p></div></div>
-<div class="hero-aside reveal" style="--i:8"><form class="listing qf" id="hero-list" data-endpoint="https://formsubmit.co/ajax/aj@metatapdigital.com" data-payment="https://buy.stripe.com/YOUR_PAYMENT_LINK" data-email="aj@metatapdigital.com">
-<div class="qf-head"><p class="qf-title">List your NYE event</p><p class="qf-sub">From $450 + GST. No commission. Live within one business day.</p></div>
+<div class="hero-ctas reveal" style="--i:7"><a class="btn btn-gold" href="#directory">Browse events <i class="ph ph-arrow-right" aria-hidden="true"></i></a><a class="btn btn-ghost" href="/sydney-fireworks-vantage-points/">Vantage points</a></div><div><button type="button" class="list-pill" data-open-list><i class="ph ph-megaphone-simple" aria-hidden="true"></i><span>List your event <b>from $450 + GST</b></span></button></div></div>
+<div class="hero-aside reveal" style="--i:8"><div class="cd cd--lg"><div class="cd-row" data-countdown role="timer" aria-label="Countdown to midnight, New Year's Eve 2026 in Sydney"><div class="cd-u"><span class="cd-n" data-u="d">00</span><span class="cd-l">days</span></div><div class="cd-u"><span class="cd-n" data-u="h">00</span><span class="cd-l">hrs</span></div><div class="cd-u"><span class="cd-n" data-u="m">00</span><span class="cd-l">min</span></div><div class="cd-u"><span class="cd-n" data-u="s">00</span><span class="cd-l">sec</span></div></div></div><p class="cd-deadline"><i class="ph ph-clock" aria-hidden="true"></i> Midnight AEDT, Thursday 31 December 2026</p></div>
+</div></section>
+<dialog class="list-modal" id="list-modal" aria-labelledby="hero-list-title">
+<button type="button" class="list-close" data-close-list aria-label="Close">&times;</button>
+<form class="listing qf" id="hero-list" data-endpoint="https://formsubmit.co/ajax/aj@metatapdigital.com" data-payment="https://buy.stripe.com/YOUR_PAYMENT_LINK" data-email="aj@metatapdigital.com">
+<div class="qf-head"><p class="qf-title" id="hero-list-title">List your NYE event</p><p class="qf-sub">From $450 + GST. No commission. Live within one business day.</p></div>
 <fieldset class="qf-pkg"><legend>Package</legend><label class="qf-opt"><input type="radio" name="package" value="Standard listing, $450 + GST" checked><span><b>$450</b><small>+ GST</small><em>Standard listing</em></span></label><label class="qf-opt qf-top6"><input type="radio" name="package" value="Top 6 featured, $1,950 + GST"><span><b>$1,950</b><small>+ GST</small><em>Top 6 featured</em></span></label></fieldset>
 <div class="fld full"><label for="hero-list-url">Event URL *</label><input id="hero-list-url" name="event_url" type="url" required placeholder="https://"></div>
 <div class="fld full"><label for="hero-list-co">Company name *</label><input id="hero-list-co" name="company" required autocomplete="organization"></div>
@@ -1377,8 +1381,8 @@
 <input type="hidden" name="_template" value="table"><input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="fld full"><button class="btn btn-gold" type="submit">Send my listing request <i class="ph ph-arrow-right" aria-hidden="true"></i></button>
 <p class="form-status" aria-live="polite"></p></div>
-</form></div>
-</div></section>
+</form>
+</dialog>
 <nav class="marquee" aria-label="Browse events by area"><div class="mq-track"><a href="/?area=Circular Quay &amp; The Rocks#directory">Circular Quay &amp; The Rocks</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=Darling Harbour &amp; Barangaroo#directory">Darling Harbour &amp; Barangaroo</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=Eastern Suburbs#directory">Eastern Suburbs</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=Inner City#directory">Inner City</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=Inner West#directory">Inner West</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=North Shore#directory">North Shore</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=Northern Beaches#directory">Northern Beaches</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=On the Harbour#directory">On the Harbour</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=Southern Sydney#directory">Southern Sydney</a><i class="ph ph-sparkle" aria-hidden="true"></i><a href="/?area=Sydney CBD#directory">Sydney CBD</a><i class="ph ph-sparkle" aria-hidden="true"></i></div><div class="mq-track" aria-hidden="true"><a tabindex="-1" href="/?area=Circular Quay &amp; The Rocks#directory">Circular Quay &amp; The Rocks</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=Darling Harbour &amp; Barangaroo#directory">Darling Harbour &amp; Barangaroo</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=Eastern Suburbs#directory">Eastern Suburbs</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=Inner City#directory">Inner City</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=Inner West#directory">Inner West</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=North Shore#directory">North Shore</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=Northern Beaches#directory">Northern Beaches</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=On the Harbour#directory">On the Harbour</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=Southern Sydney#directory">Southern Sydney</a><i class="ph ph-sparkle" aria-hidden="true"></i><a tabindex="-1" href="/?area=Sydney CBD#directory">Sydney CBD</a><i class="ph ph-sparkle" aria-hidden="true"></i></div></nav>
 <section class="sec sec--prio" aria-labelledby="prio-h"><div class="wrap">
 <div class="sec-head split"><h2 id="prio-h" class="reveal">Priority listings</h2><p class="reveal" style="--i:1">Hand-picked NYE 2026 events with tickets on sale now. Venues can <a href="/list-your-event/">claim a priority spot</a>.</p></div>
@@ -2490,12 +2494,12 @@
 <ul class="ev-tags"><li class="ev-fw"><i class="ph ph-sparkle" aria-hidden="true"></i> Both 9pm &amp; midnight</li><li>Cruises</li><li>Harbourfront</li></ul>
 <div class="ev-foot"><div class="ev-price"><b>$1,500</b><span>from, per person</span></div>
 <a class="btn btn-gold btn-sm ev-book" href="https://www.sydneyharbourescapes.com.au/boat/nye-cruise-tickets/galaxy-charters/hire/39066515" target="_blank" rel="noopener sponsored">Book <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a></div>
-</article><article class="ev reveal" style="--i:1;view-transition-name:ev-sydney-sundancer-nye-cruise" data-cats="cruise harbour dining fine-dining" data-area="On the Harbour" data-price="1600" data-featured="0" data-order="145" data-search="sydney sundancer nye cruise sydney sundancer (sydney harbour escapes) darling harbour on the harbour cruise harbour dining fine-dining a 50-guest boat serving bollinger and gourmet food across a long evening.">
+</article><article class="ev reveal" style="--i:1;view-transition-name:ev-sydney-sundancer-nye-cruise" data-cats="cruise harbour dining fine-dining" data-area="On the Harbour" data-price="1700" data-featured="0" data-order="145" data-search="sydney sundancer nye cruise sydney sundancer (sydney harbour escapes) darling harbour on the harbour cruise harbour dining fine-dining a 50-guest boat serving bollinger and gourmet food across a long evening.">
 <div class="ev-top"><span class="ev-loc"><i class="ph ph-map-pin" aria-hidden="true"></i> Darling Harbour, On the Harbour</span></div>
 <h3><a class="ev-link" href="/events/sydney-sundancer-nye-cruise/">Sydney Sundancer NYE Cruise</a></h3>
 <p>A 50-guest boat serving Bollinger and gourmet food across a long evening.</p>
 <ul class="ev-tags"><li class="ev-fw"><i class="ph ph-sparkle" aria-hidden="true"></i> Both 9pm &amp; midnight</li><li>Cruises</li><li>Harbourfront</li></ul>
-<div class="ev-foot"><div class="ev-price"><b>$1,600</b><span>from, per person</span></div>
+<div class="ev-foot"><div class="ev-price"><b>$1,700</b><span>from, per person</span></div>
 <a class="btn btn-gold btn-sm ev-book" href="https://www.sydneyharbourescapes.com.au/boat/nye-cruise-tickets/sydney-sundancer/hire/39066506" target="_blank" rel="noopener sponsored">Book <i class="ph ph-arrow-up-right" aria-hidden="true"></i></a></div>
 </article><article class="ev reveal" style="--i:2;view-transition-name:ev-bundeena-nye-cruise" data-cats="cruise harbour party" data-area="On the Harbour" data-price="690" data-featured="0" data-order="146" data-search="bundeena nye cruise bundeena (sydney harbour escapes), birkenhead point wharf drummoyne on the harbour cruise harbour party a seven-hour cruise from birkenhead point with food and live entertainment. drinks are bought at the bar.">
 <div class="ev-top"><span class="ev-loc"><i class="ph ph-map-pin" aria-hidden="true"></i> Drummoyne, On the Harbour</span></div>
@@ -2932,6 +2936,6 @@
 <p class="fine credits">Photography via Wikimedia Commons. <a href="https://commons.wikimedia.org/wiki/File:Sydney_Harbour_fireworks_and_smoke_2023.jpg" rel="noopener" target="_blank">Photo: Dicklyon</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license" target="_blank">CC BY-SA 4.0</a>), resized. <a href="https://commons.wikimedia.org/wiki/File:Sydney_welcomes_2025.jpg" rel="noopener" target="_blank">Photo: Dicklyon</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license" target="_blank">CC BY-SA 4.0</a>), resized. <a href="https://commons.wikimedia.org/wiki/File:Sydney_habour_bridge_%26_opera_house_fireworks_new_year_eve_2008.jpg" rel="noopener" target="_blank">Photo: Linh_rOm</a> (<a href="https://creativecommons.org/licenses/by/2.0/" rel="noopener license" target="_blank">CC BY 2.0</a>), resized. <a href="https://commons.wikimedia.org/wiki/File:NYE2014_-_Sydney_Harbour.JPG" rel="noopener" target="_blank">Photo: Ian Rose</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" rel="noopener license" target="_blank">CC BY-SA 4.0</a>), resized.</p>
 </div></footer>
 <div class="grain" aria-hidden="true"></div>
-<script src="/main.js?v=d0465dbdb1" defer></script>
+<script src="/main.js?v=d0bece0da6" defer></script>
 </body>
 </html>
