@@ -5123,5 +5123,3309 @@
     "url": "https://bookings.nowbookit.com/?accountid=41fb4e19-218e-47dd-a306-442ab2dc5408&venueid=14918&colors=hex,000000&font=PT%20Serif&date=2026-12-31&serviceids=event_TFH79CV5I1DUH_1794217502825",
     "featured": false,
     "blurb": "The Observer Hotel's first New Year's Eve, a ticketed night in The Rocks with a three-hour food and drinks package and a DJ until 1:30am. Step onto George Street for a front-row view of the Harbour Bridge fireworks, and keep your booking confirmation handy to get through The Rocks checkpoints."
+  },
+  {
+    "slug": "dean-and-nancy-on-22-nye",
+    "name": "New Year's Eve Soirée Dinner at Dean & Nancy on 22",
+    "venue": "Dean & Nancy on 22, A by Adina, 2 Hunter St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "dining",
+      "rooftop"
+    ],
+    "price_from": 190,
+    "price_text": "$190pp bar, cocktail table or table seating; $230pp premium booth with a bottle of Champagne",
+    "time": "Seating 7:30pm to 8:00pm; first course 8:15pm",
+    "includes": [
+      "Five-course menu",
+      "Live entertainment",
+      "Champagne as midnight approaches"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/deanandnancyon22/dean-nancy-new-year-soiree-2026-6152599377133568",
+    "featured": false,
+    "blurb": "A five-course dinner with live entertainment in a level 22 cocktail bar with city views."
+  },
+  {
+    "slug": "zaffi-nye-bottomless-brunch",
+    "name": "New Year's Eve Bottomless Brunch at Zaffi",
+    "venue": "Zaffi Sydney, Little Hunter St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 79,
+    "price_text": "$79 non-alcoholic, $99 standard, $139 premium (each with a 2-hour beverage package)",
+    "time": "12:00pm to 5:00pm",
+    "includes": [
+      "Eight-dish Lebanese sharing menu",
+      "Two-hour beverage package"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://sevn.ly/xjHNsjBh",
+    "featured": false,
+    "blurb": "A daytime Lebanese sharing brunch with a two-hour drinks package on the last day of 2026."
+  },
+  {
+    "slug": "zaffi-nye-dinner-party",
+    "name": "New Year's Eve Dinner & Party at Zaffi",
+    "venue": "Zaffi Sydney, Little Hunter St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 49,
+    "price_text": "Express menu $49, Signature banquet $99, Premium banquet $129; optional 3-hour drinks package +$49; free walk-in entry from 10:30pm",
+    "time": "8:00pm to 4:00am",
+    "includes": [
+      "Lebanese dinner menus",
+      "Music",
+      "Midnight countdown"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://sevn.ly/xgqOhwhL",
+    "featured": false,
+    "blurb": "Lebanese dinner sittings followed by a party and countdown that runs until 4am."
+  },
+  {
+    "slug": "manzo-premiere-nye",
+    "name": "New Year's Eve: The Manzo Premiere",
+    "venue": "Manzo Bisteccheria, Quay Quarter, 50 Bridge St",
+    "suburb": "Sydney CBD",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 195,
+    "price_text": "From $195 (three experiences, including Front Row balcony tables)",
+    "time": "5:00pm to 1:00am",
+    "includes": [
+      "Three-course or four-course Italian menus",
+      "Front Row balcony option"
+    ],
+    "fireworks": "Front Row balcony tables with Harbour Bridge views",
+    "age": "Check with venue",
+    "url": "https://www.manzo.com.au/new-years-eve-sydney",
+    "featured": false,
+    "blurb": "Italian steakhouse dining at Quay Quarter with three NYE packages, including balcony tables facing the Harbour Bridge."
+  },
+  {
+    "slug": "bistro-st-jacques-nye",
+    "name": "New Year's Eve Dinner at Bistro St Jacques",
+    "venue": "Bistro St Jacques, 96 Pitt St",
+    "suburb": "Redfern",
+    "area": "Inner City",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 195,
+    "price_text": "$195pp",
+    "time": "5:00pm to 11:59pm (two sittings)",
+    "includes": [
+      "Five-course French menu",
+      "Glass of Blanc de Blancs on arrival"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.bistrostjacques.com.au/whats-on/new-years-eve",
+    "featured": false,
+    "blurb": "A five-course French dinner at a Redfern neighbourhood bistro, with two sittings."
+  },
+  {
+    "slug": "sheraton-grand-hyde-park-nye-buffet",
+    "name": "Sheraton Grand New Year's Eve Buffet",
+    "venue": "Sheraton Grand Sydney Hyde Park, Elizabeth St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 245,
+    "price_text": "$245 per ticket",
+    "time": "5:30pm to 8:30pm",
+    "includes": [
+      "Seafood on ice",
+      "Carvery station",
+      "Dessert selection",
+      "Three-hour beer and wine package"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/sheratonlevelonerestaurantsydsi/new-years-eve-dinner-buffet-6469069900562432",
+    "featured": false,
+    "blurb": "An early buffet overlooking Hyde Park, finishing in time to head out for the fireworks."
+  },
+  {
+    "slug": "razz-room-le-ctrl-freak-nye",
+    "name": "Le CTRL Freak: New Year's Eve at Razz Room",
+    "venue": "Razz Room, York St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry; walk-ins only",
+    "time": "4:00pm to 4:00am",
+    "includes": [
+      "Extended happy hour 4pm to 8pm",
+      "DJs D.D. Mirage, Earnest J and Champs"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.oddculture.group/event/le-ctrl-freak-new-year-s-eve",
+    "featured": false,
+    "blurb": "A free-entry Balearic, disco and house night run by the UNDR CTRL label."
+  },
+  {
+    "slug": "big-gay-piano-bar-nye-oxford-hotel",
+    "name": "Big Gay Piano Bar: New Year's Eve Cabaret Party",
+    "venue": "Ginger's, The Oxford Hotel, 134 Oxford St",
+    "suburb": "Darlinghurst",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 49,
+    "price_text": "From $49",
+    "time": "6:30pm to 10:30pm, then DJ countdown",
+    "includes": [
+      "Live piano bar with song requests",
+      "Guests Hannah Conda, Erin Clare and Ethan Jones",
+      "DJ for the countdown"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://events.humanitix.com/bgpb-nye",
+    "featured": false,
+    "blurb": "A sing-along piano bar and cabaret session with John Milligan, followed by a DJ for the countdown."
+  },
+  {
+    "slug": "acapulco-el-vista-nye",
+    "name": "Acapulco El Vista Bar & Lounge New Year's Eve",
+    "venue": "Acapulco El Vista, Pullman Quay Grand Sydney Harbour, Macquarie St",
+    "suburb": "Circular Quay",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "party",
+      "harbour"
+    ],
+    "price_from": 1200,
+    "price_text": "$1,200pp",
+    "time": "8:00pm to 1:00am",
+    "includes": [
+      "Free-flow drinks package with Champagne",
+      "Five cocktail tickets",
+      "Grazing, canapés and seafood station",
+      "Live DJ"
+    ],
+    "fireworks": "Harbour views over Circular Quay",
+    "age": "18+",
+    "url": "https://www.acapulcoelvista.com.au/",
+    "featured": false,
+    "blurb": "An all-inclusive bar party overlooking Circular Quay with free-flow drinks and a seafood station."
+  },
+  {
+    "slug": "pearl-dining-nye",
+    "name": "New Year's Eve Banquet at Pearl",
+    "venue": "Pearl Dining, Quay Quarter, 50 Bridge St",
+    "suburb": "Sydney CBD",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 188,
+    "price_text": "$188pp adults, $68 children 12 and under ($100pp deposit)",
+    "time": "Sittings at 6:00pm and 9:15pm",
+    "includes": [
+      "Banquet menu",
+      "Terrace access at midnight"
+    ],
+    "fireworks": "Midnight Harbour Bridge fireworks from the terrace (no view from tables)",
+    "age": "All ages (children's banquet)",
+    "url": "https://www.sevenrooms.com/explore/pearldining/reservations/create/upgrades/?date=2026-12-31",
+    "featured": false,
+    "blurb": "A banquet with two sittings; later diners can step onto the terrace for the midnight Harbour Bridge fireworks."
+  },
+  {
+    "slug": "paragon-hotel-rooftop-nye",
+    "name": "NYE at Paragon Hotel Rooftop",
+    "venue": "Paragon Hotel Rooftop",
+    "suburb": "Circular Quay",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 149,
+    "price_text": "From $149",
+    "time": "6:00pm to 3:00am",
+    "includes": [
+      "Rooftop party",
+      "DJs and dancing"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/nye-at-paragon-hotel-rooftop-circular-quay-tickets-2005217650973",
+    "featured": false,
+    "blurb": "A rooftop pub party a few minutes from the Circular Quay vantage points."
+  },
+  {
+    "slug": "sweethearts-terraza-nye",
+    "name": "Sweethearts Terraza NYE 2026",
+    "venue": "Sweethearts Terraza, Level 3, 33-35 Darlinghurst Rd",
+    "suburb": "Potts Point",
+    "area": "Inner City",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 150,
+    "price_text": "$150pp standard; upgrades available, The Works $200",
+    "time": "7:30pm to 12:00am",
+    "includes": [
+      "Canapés",
+      "Four-hour beverage package",
+      "Live DJ"
+    ],
+    "fireworks": "No direct view (early fireworks shown on TVs)",
+    "age": "18+",
+    "url": "https://moshtix.com.au/v2/event/sweethearts-terraza-nye-2026/202442",
+    "featured": false,
+    "blurb": "A Kings Cross rooftop party with canapés, a four-hour drinks package and a DJ until midnight."
+  },
+  {
+    "slug": "jigarthanda-tamil-nye-mansions",
+    "name": "Jigarthanda: Tamil NYE Club Night",
+    "venue": "Mansions Potts Point, 24 Bayswater Rd",
+    "suburb": "Potts Point",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 19,
+    "price_text": "From $19",
+    "time": "9:30pm to 3:00am",
+    "includes": [
+      "Tamil club music all night",
+      "Countdown"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/jigarthanda-tamil-nye-club-night-tickets-2005517513871",
+    "featured": false,
+    "blurb": "A Tamil music club night at Mansions running through the countdown to 3am."
+  },
+  {
+    "slug": "indianclubx-bollywood-nye-blackbird",
+    "name": "Bollywood NYE Party at Blackbird (Indianclubx)",
+    "venue": "Blackbird Cafe, Balcony Level, Cockle Bay Wharf",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "party"
+    ],
+    "price_from": 35,
+    "price_text": "From $35",
+    "time": "10:00pm to 3:00am",
+    "includes": [
+      "Bollywood and Desi DJs"
+    ],
+    "fireworks": "Darling Harbour fireworks",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/bollywood-nye-madness-till-5am-blackbird-darling-harbour-tickets-2003289419581",
+    "featured": false,
+    "blurb": "A Bollywood club night at Cockle Bay Wharf with a view of the Darling Harbour fireworks."
+  },
+  {
+    "slug": "captain-cook-iii-nye-party-cruise",
+    "name": "New Year's Eve Party onboard Captain Cook III",
+    "venue": "Captain Cook III, King Street Wharf",
+    "suburb": "Darling Harbour",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "party",
+      "harbour"
+    ],
+    "price_from": 1399,
+    "price_text": "From $1,399",
+    "time": "7:30pm to 12:45am",
+    "includes": [
+      "4+ hour cruise inside the exclusion zone",
+      "Grazing stations and canapés",
+      "Premium beverages",
+      "French Champagne at midnight",
+      "Party DJ"
+    ],
+    "fireworks": "Both 9pm & midnight",
+    "age": "Check with venue",
+    "url": "https://www.captaincook.com.au/whats-on/sydney-new-years-eve/nye-fireworks-party/",
+    "featured": false,
+    "blurb": "A standing cocktail party cruise on a multi-level vessel inside the fireworks exclusion zone."
+  },
+  {
+    "slug": "oz-jet-boating-nye-fireworks-cruises",
+    "name": "New Year's Eve Fireworks Cruises with Oz Jet Boating",
+    "venue": "Oz Jet Boating, North Sydney Wharf, High St",
+    "suburb": "North Sydney",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "harbour",
+      "family"
+    ],
+    "price_from": 500,
+    "price_text": "From $500",
+    "time": "9pm cruise 8:30pm to 9:30pm; midnight cruise 10:45pm to 12:45am",
+    "includes": [
+      "Small open-top boat",
+      "Position at the front of the exclusion zone"
+    ],
+    "fireworks": "9pm or midnight (separate cruises)",
+    "age": "Check with venue",
+    "url": "https://ozjetboating.com.au/sydney-harbour-nye-cruise/",
+    "featured": false,
+    "blurb": "Small-group open-top boat trips for either the 9pm or the midnight fireworks."
+  },
+  {
+    "slug": "terrace-on-the-domain-nye",
+    "name": "New Year's Eve at Terrace on the Domain",
+    "venue": "Terrace on the Domain, 1 Art Gallery Rd",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 500,
+    "price_text": "$500pp GA + booking fee",
+    "time": "7:30pm to 12:30am",
+    "includes": [
+      "Five-hour drinks package",
+      "Unlimited canapés and food stations",
+      "DJs",
+      "Access to the Botanic Gardens for the midnight fireworks"
+    ],
+    "fireworks": "Midnight fireworks from the Botanic Gardens",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-at-terrace-on-the-domain-tickets-2003996947817",
+    "featured": false,
+    "blurb": "An Italian-themed party at the Domain with drinks, food stations and garden access for the midnight fireworks."
+  },
+  {
+    "slug": "atelier-by-sofitel-nye-dinner",
+    "name": "New Year's Eve Dinner at Atelier by Sofitel",
+    "venue": "Atelier by Sofitel, Level 3, Sofitel Sydney Darling Harbour, 12 Darling Dr",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "dining",
+      "fine-dining"
+    ],
+    "price_from": 255,
+    "price_text": "Adult $255; vegetarian menu $155; children 5 to 11 $99",
+    "time": "From 5:30pm",
+    "includes": [
+      "Five-course set menu"
+    ],
+    "fireworks": "Not stated",
+    "age": "All ages (children's menu)",
+    "url": "https://www.sevenrooms.com/explore/atelierbysofitel/reservations/create/search/",
+    "featured": false,
+    "blurb": "A five-course French dinner at the hotel restaurant overlooking Darling Harbour."
+  },
+  {
+    "slug": "w-sydney-living-room-bar-nye",
+    "name": "New Year's Eve at Living Room Bar, W Sydney",
+    "venue": "Living Room Bar, W Sydney, 31 Wheat Rd",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "party"
+    ],
+    "price_from": 100,
+    "price_text": "$100",
+    "time": "From 8:00pm",
+    "includes": [
+      "Live DJs",
+      "NYE food menu",
+      "Signature cocktails"
+    ],
+    "fireworks": "9pm Darling Harbour fireworks",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/xuvhMal2",
+    "featured": false,
+    "blurb": "A lobby-level cocktail bar session with DJs and views of the 9pm Darling Harbour fireworks."
+  },
+  {
+    "slug": "el-corte-darling-harbour-nye",
+    "name": "New Year's Eve at El Corte",
+    "venue": "El Corte, Shop 2 C08, Ground Floor, ICC Sydney",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 400,
+    "price_text": "From $400 (Firework Seating, Dining Dome or Outside Booth)",
+    "time": "From 6:00pm (early and late sessions)",
+    "includes": [
+      "Four-course Argentine menu",
+      "Glass of Veuve Clicquot on arrival"
+    ],
+    "fireworks": "Front-row views of the Darling Harbour fireworks",
+    "age": "Check with venue",
+    "url": "https://elcorte.com.au/whats-on/new-years-eve-el-corte-2026/",
+    "featured": false,
+    "blurb": "An Argentine steakhouse feast on the Darling Harbour waterfront with reserved fireworks seating."
+  },
+  {
+    "slug": "ibis-darling-harbour-nye-seafood-platter",
+    "name": "New Year's Eve Seafood Platter at ibis",
+    "venue": "ibis Sydney Darling Harbour, 70 Murray St",
+    "suburb": "Pyrmont",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": null,
+    "price_text": "$49 per platter; $59 with a glass of Dal Zotto Prosecco",
+    "time": "Available on New Year's Eve",
+    "includes": [
+      "Chilled seafood platter for sharing"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.darlingharbour.com/whats-on/events/nye-seafood-platter-at-ibis",
+    "featured": false,
+    "blurb": "A low-cost seafood sharing platter to start the night before the fireworks."
+  },
+  {
+    "slug": "planar-restaurant-nye",
+    "name": "Planar New Year's Eve 2026",
+    "venue": "Planar Restaurant, Shop C08, Ground Floor, ICC Sydney",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 150,
+    "price_text": "$150 adults, $75 children under 12 (1.5-hour seating)",
+    "time": "5:00pm to midnight",
+    "includes": [
+      "Curated menu",
+      "Priority outdoor canopy seating"
+    ],
+    "fireworks": "Darling Harbour fireworks",
+    "age": "All ages (children's price)",
+    "url": "https://www.planarrestaurant.com.au/whats-on/new-years-eve-2026/",
+    "featured": false,
+    "blurb": "Waterfront dining in 1.5-hour seatings with views of the Darling Harbour fireworks."
+  },
+  {
+    "slug": "cafe-del-mar-talum-nye",
+    "name": "New Year's Eve 2026: Café del Mar x Talum Australia",
+    "venue": "Café del Mar Sydney, Rooftop Terrace, 35 Wheat Rd, Cockle Bay Wharf",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 234,
+    "price_text": "From $234 (GA and VIP options)",
+    "time": "5:00pm to 2:00am",
+    "includes": [
+      "Two-hour beverage package",
+      "Roaming canapés",
+      "DJs (Afro House)",
+      "VIP area option"
+    ],
+    "fireworks": "Harbour fireworks views from the rooftop",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/cafe-del-mar-x-talum-australia-new-years-eve-2026-tickets-2002598101831",
+    "featured": false,
+    "blurb": "A rooftop Afro House party over Cockle Bay with drinks packages and fireworks views."
+  },
+  {
+    "slug": "mrs-jones-orient-nye-dinner",
+    "name": "NYE Dinner and Drinks Package at Mrs Jones",
+    "venue": "Mrs Jones Dining, Level 1, The Orient Hotel, cnr Kendall Ln and Argyle St",
+    "suburb": "The Rocks",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 195,
+    "price_text": "$195",
+    "time": "From 5:30pm",
+    "includes": [
+      "Three-course menu",
+      "Two-hour drinks package",
+      "Glass of Moët on arrival"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.orienthotel.com.au/wp-content/uploads/2026/11/NYE-26-Menu-Drinks-BOOKING-form.pdf",
+    "featured": false,
+    "blurb": "A three-course dinner with a two-hour drinks package upstairs at The Orient Hotel."
+  },
+  {
+    "slug": "nye-live-at-the-orient",
+    "name": "NYE Live at the Orient",
+    "venue": "The Orient Hotel, 87-89 George St",
+    "suburb": "The Rocks",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "party"
+    ],
+    "price_from": 45,
+    "price_text": "$45",
+    "time": "From 6:00pm",
+    "includes": [
+      "Welcome drink",
+      "Live bands Reckless and Kirk Burgess",
+      "DJs across three levels",
+      "Guaranteed entry"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://tickets.oztix.com.au/outlet/event/048e255d-5bf9-4ab1-a871-9b293f5ce3ec",
+    "featured": false,
+    "blurb": "A three-level pub party in The Rocks with live bands, DJs and guaranteed entry."
+  },
+  {
+    "slug": "mercantile-rooftop-nye",
+    "name": "NYE Rooftop Party 2026 at The Mercantile",
+    "venue": "The Mercantile Hotel rooftop, 25 George St",
+    "suburb": "The Rocks",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "party",
+      "rooftop",
+      "harbour"
+    ],
+    "price_from": 550,
+    "price_text": "$550pp + booking fee",
+    "time": "6:00pm to 2:00am",
+    "includes": [
+      "Four-hour beverage package",
+      "Roaming canapés",
+      "Glass of bubbles on arrival"
+    ],
+    "fireworks": "Both 9pm & midnight",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/the-mercantile-rooftop-nye-party-2026",
+    "featured": false,
+    "blurb": "A rooftop party at the Irish pub beside the Harbour Bridge with a four-hour drinks package."
+  },
+  {
+    "slug": "brasserie-1930-capella-nye",
+    "name": "New Year's Eve Shared Menu at Brasserie 1930",
+    "venue": "Brasserie 1930, Capella Sydney",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "dining",
+      "fine-dining"
+    ],
+    "price_from": 195,
+    "price_text": "$195pp including a glass of NV Veuve Clicquot",
+    "time": "Not stated",
+    "includes": [
+      "Shared menu (lobster spaghetti, lamb backstrap)",
+      "Glass of NV Veuve Clicquot"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://capellahotels.com/assets/docs/sydney/Brasserie_1930_NYE_Menu_2026.pdf",
+    "featured": false,
+    "blurb": "A shared French brasserie menu at the Capella hotel with a glass of Veuve Clicquot."
+  },
+  {
+    "slug": "shell-house-nye",
+    "name": "New Year's Eve 2026 at Shell House",
+    "venue": "Shell House, 37 Margaret St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "dining",
+      "rooftop"
+    ],
+    "price_from": null,
+    "price_text": "Reservations; no ticket price published",
+    "time": "Not stated",
+    "includes": [
+      "Menzies Bar",
+      "Dining Room",
+      "Sky Bar with DJs",
+      "Clocktower Bar private events"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://shellhouse.com.au/home/new-years-eve/",
+    "featured": false,
+    "blurb": "The heritage building's bars and dining room open as usual for drop-ins before or after the fireworks."
+  },
+  {
+    "slug": "harbour-view-hotel-nye",
+    "name": "New Year's Eve at Harbour View Hotel",
+    "venue": "Harbour View Hotel, 18 Lower Fort St",
+    "suburb": "The Rocks",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "party",
+      "harbour"
+    ],
+    "price_from": 55,
+    "price_text": "$55pp limited entry tickets",
+    "time": "3:00pm to 2:00am",
+    "includes": [
+      "Entry to the pub"
+    ],
+    "fireworks": "Both 9pm & midnight",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-limited-tickets-tickets-2006000647938",
+    "featured": false,
+    "blurb": "Ticketed entry to a pub beside the southern end of the Harbour Bridge for both fireworks shows."
+  },
+  {
+    "slug": "opera-view-opt-nye",
+    "name": "New Year's Eve on Sydney's Front Row with Opera View",
+    "venue": "Opera View, Level 4, Overseas Passenger Terminal, 130 Argyle St",
+    "suburb": "The Rocks",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "party",
+      "harbour"
+    ],
+    "price_from": 695,
+    "price_text": "$695 to $1,999 (listed as sold out)",
+    "time": "7:00pm to 2:00am",
+    "includes": [],
+    "fireworks": "Harbour fireworks views",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-on-sydneys-front-row-with-opera-view-tickets-2001433532573",
+    "featured": false,
+    "blurb": "A party on the top level of the Overseas Passenger Terminal facing the Opera House; tickets are shown as sold out."
+  },
+  {
+    "slug": "fortune-of-war-nye",
+    "name": "New Year's Eve 2026 at the Fortune of War",
+    "venue": "Fortune of War, 137 George St",
+    "suburb": "The Rocks",
+    "area": "Circular Quay & The Rocks",
+    "categories": [
+      "party"
+    ],
+    "price_from": 43.66,
+    "price_text": "From $43.66 (Eventbrite)",
+    "time": "5:00pm to midnight",
+    "includes": [],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-2026-the-fortune-of-war-tickets-2004700753920",
+    "featured": false,
+    "blurb": "A ticketed night at Sydney's oldest pub, which dates from 1828."
+  },
+  {
+    "slug": "sydney-star-nye-cruise",
+    "name": "New Year's Eve Sydney Harbour Cruise on Sydney Star",
+    "venue": "Sydney Star (Sydney Star Cruises), Pyrmont Bay Wharf",
+    "suburb": "Pyrmont",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "harbour"
+    ],
+    "price_from": 1166.04,
+    "price_text": "From $1,166.04 (Eventbrite)",
+    "time": "From 7:00pm",
+    "includes": [
+      "Cruise inside the exclusion zone"
+    ],
+    "fireworks": "From inside the exclusion zone",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-sydney-harbour-cruise-tickets-1999981614848",
+    "featured": false,
+    "blurb": "A fireworks cruise departing Pyrmont Bay Wharf that holds position inside the exclusion zone."
+  },
+  {
+    "slug": "hamptons-sydney-nye-boat-party",
+    "name": "New Years Eve Boat Party 2026 on Hamptons Sydney",
+    "venue": "Hamptons Sydney, King Street Wharf 6",
+    "suburb": "Darling Harbour",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "party",
+      "harbour"
+    ],
+    "price_from": 949,
+    "price_text": "$949 to $1,149",
+    "time": "7:00pm to 1:00am",
+    "includes": [
+      "Two-level vessel with wrap-around windows"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-boat-party-2026-tickets-2003589025711",
+    "featured": false,
+    "blurb": "A boat party on a two-level catamaran departing King Street Wharf."
+  },
+  {
+    "slug": "solare-superyacht-nye-cruise",
+    "name": "Solaré New Year's Eve 2026 Harbour Cruise",
+    "venue": "Solaré superyacht, King Street Wharf 3",
+    "suburb": "Darling Harbour",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "party",
+      "harbour"
+    ],
+    "price_from": 850,
+    "price_text": "$850 to $10,000",
+    "time": "From 8:00pm",
+    "includes": [
+      "Harbour of Light Parade",
+      "DJs Allias and Aura"
+    ],
+    "fireworks": "Midnight",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/solare-new-years-eve-2026-sydney-harbour-cruise-tickets-2002108571633",
+    "featured": false,
+    "blurb": "A 150-foot superyacht with a restaurant and bar that joins the light parade and stays out for midnight."
+  },
+  {
+    "slug": "home-the-venue-nye",
+    "name": "Home NYE Party 2026/27",
+    "venue": "Home The Venue, 101/1-5 Wheat Rd, Cockle Bay Wharf",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "party"
+    ],
+    "price_from": 24.76,
+    "price_text": "$24.76 to $143 (Eventbrite)",
+    "time": "From 8:00pm",
+    "includes": [
+      "Full-venue club night"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/home-nye-party-202627-tickets-1732649283649",
+    "featured": false,
+    "blurb": "A full-venue nightclub party at Cockle Bay Wharf."
+  },
+  {
+    "slug": "soda-factory-nye",
+    "name": "NYE 2026 at The Soda Factory",
+    "venue": "The Soda Factory, 16 Wentworth Ave",
+    "suburb": "Surry Hills",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 22.59,
+    "price_text": "$22.59 to $126.39 (Eventbrite)",
+    "time": "From 5:00pm",
+    "includes": [],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/nye-2026-at-the-soda-factory-tickets-2005234407091",
+    "featured": false,
+    "blurb": "A ticketed countdown at the Surry Hills soda-fountain bar and club."
+  },
+  {
+    "slug": "freedom-mascot-nye-cruise",
+    "name": "Freedom & Mascot NYE Fireworks Cruise",
+    "venue": "Freedom & Mascot, Towns Place Wharf, 4 Towns Pl",
+    "suburb": "Millers Point",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "harbour"
+    ],
+    "price_from": 749,
+    "price_text": "$749 to $1,049",
+    "time": "5:30pm to 1:30am",
+    "includes": [
+      "All-inclusive food and drinks",
+      "Full boat access",
+      "Open-air decks"
+    ],
+    "fireworks": "Harbour fireworks",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/freedom-mascot-sydney-nye-fireworks-all-inclusive-open-air-decks-tickets-2004544062251",
+    "featured": false,
+    "blurb": "An all-inclusive fireworks cruise with open-air decks departing Towns Place Wharf."
+  },
+  {
+    "slug": "red-schooner-rhib-farm-cove-nye",
+    "name": "NYE Midnight Fireworks on a 4.5m RHIB in Farm Cove",
+    "venue": "4.5m RHIB (Red Schooner Ocean Adventure), Farm Cove",
+    "suburb": "Sydney Harbour",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "harbour"
+    ],
+    "price_from": 266.03,
+    "price_text": "$266.03 (Eventbrite)",
+    "time": "10:30pm to 1:00am",
+    "includes": [
+      "Small rigid inflatable boat in Farm Cove"
+    ],
+    "fireworks": "Midnight only",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/nye-midnight-fireworks-on-a-45m-rhib-farm-cove-tickets-2004053626344",
+    "featured": false,
+    "blurb": "A small inflatable boat trip to watch the midnight fireworks from Farm Cove."
+  },
+  {
+    "slug": "rhona-h-tallship-nye-sail",
+    "name": "NYE Fireworks Sail on Tallship Rhona H",
+    "venue": "Tallship Rhona H (Red Schooner Ocean Adventure)",
+    "suburb": "Sydney Harbour",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "harbour"
+    ],
+    "price_from": 901.34,
+    "price_text": "$901.34 (Eventbrite)",
+    "time": "6:30pm to 1:30am",
+    "includes": [
+      "Sail on a 1942 timber tallship",
+      "Stargazing between displays"
+    ],
+    "fireworks": "Both 9pm & midnight",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/nye-fireworks-sail-on-tallship-rhona-h-tickets-2004052243207",
+    "featured": false,
+    "blurb": "A sail on a classic 1942 timber tallship for both fireworks displays."
+  },
+  {
+    "slug": "rose-bay-pontoon-boat-nye",
+    "name": "Sydney Pontoon Boat: New Year's Eve on Sydney Harbour",
+    "venue": "Pontoon boat (Marine Lifestyles), Rose Bay Wharf",
+    "suburb": "Rose Bay",
+    "area": "On the Harbour",
+    "categories": [
+      "cruise",
+      "harbour",
+      "family"
+    ],
+    "price_from": 260.73,
+    "price_text": "$260.73 to $345.44 (Eventbrite)",
+    "time": "6:30pm to 9:30pm",
+    "includes": [
+      "Pontoon boat on the harbour"
+    ],
+    "fireworks": "Harbour fireworks",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/sydney-pontoon-boat-new-years-eve-on-sydney-harbour-fireworks-2026-tickets-2002926305497",
+    "featured": false,
+    "blurb": "An early-evening pontoon boat outing from Rose Bay Wharf."
+  },
+  {
+    "slug": "aori-restaurant-nye",
+    "name": "New Year's Eve at AORI Restaurant",
+    "venue": "AORI Restaurant, 39 Lime St",
+    "suburb": "Sydney CBD",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 212.02,
+    "price_text": "$212.02 (Eventbrite)",
+    "time": "5:00pm to 11:30pm",
+    "includes": [
+      "Modern Japanese menu"
+    ],
+    "fireworks": "Darling Harbour fireworks",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/new-years-eve-tickets-2003848411541",
+    "featured": false,
+    "blurb": "Modern Japanese dining at King Street Wharf with views of the Darling Harbour fireworks."
+  },
+  {
+    "slug": "alegre-bar-dining-nye",
+    "name": "New Year's Eve at Alegre Bar & Dining",
+    "venue": "Alegre Bar & Dining, 21-23 Lime St",
+    "suburb": "Sydney CBD",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 169.67,
+    "price_text": "$169.67 (Eventbrite)",
+    "time": "5:00pm to 1:00am",
+    "includes": [],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/new-years-eve-tickets-2005522312223",
+    "featured": false,
+    "blurb": "A ticketed dinner and party at a King Street Wharf bar and restaurant."
+  },
+  {
+    "slug": "ultimate-nye-pub-crawl-big-night-out",
+    "name": "The Ultimate NYE 2027 Pub Crawl",
+    "venue": "Starts at World Square Bar, 644 George St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "party"
+    ],
+    "price_from": 74.37,
+    "price_text": "$74.37 to $106.14 (Eventbrite)",
+    "time": "6:00pm to 4:00am",
+    "includes": [
+      "Guided pub crawl"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/the-ultimate-nye-2027-pub-crawl-sydney-new-years-eve-tickets-2004739689377",
+    "featured": false,
+    "blurb": "A guided city pub crawl aimed at students, backpackers and locals."
+  },
+  {
+    "slug": "outloud-nye-mansions",
+    "name": "OUTLOUD Sydney: New Year's Eve",
+    "venue": "Mansions Potts Point, 24 Bayswater Rd",
+    "suburb": "Potts Point",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free to $22.49 (Eventbrite)",
+    "time": "9:00pm to 5:00am",
+    "includes": [],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/outloud-sydney-new-years-eve-tickets-2005432783440",
+    "featured": false,
+    "blurb": "A late club night at Mansions in Kings Cross running until 5am."
+  },
+  {
+    "slug": "ryz-bollywood-nye-mansions",
+    "name": "Bollywood New Year's Eve 2026 (RYZ)",
+    "venue": "Mansions Potts Point, 24 Bayswater Rd",
+    "suburb": "Potts Point",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 24.61,
+    "price_text": "$24.61 to $64.84 (Eventbrite)",
+    "time": "10:30pm to 5:00am",
+    "includes": [
+      "Bollywood, commercial and hip-hop DJs"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/bollywood-new-years-eve-2026-tickets-2005563097212",
+    "featured": false,
+    "blurb": "A Bollywood and commercial hits club night with a midnight countdown."
+  },
+  {
+    "slug": "posh-nights-bollywood-nye-room-22",
+    "name": "Sydney NYE 2027: Biggest Bollywood Party (Room 22)",
+    "venue": "Room 22, 22 Bayswater Rd",
+    "suburb": "Potts Point",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 29.99,
+    "price_text": "$29.99 to $1,800 (Eventbrite)",
+    "time": "10:30pm to 6:00am",
+    "includes": [
+      "DJ Daksh",
+      "Dhol performers"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/sydney-nye-2027-biggest-bollywood-party-tickets-2005497544141",
+    "featured": false,
+    "blurb": "A Bollywood club night in Kings Cross running until 6am."
+  },
+  {
+    "slug": "palms-on-oxford-nye",
+    "name": "New Years Eve at Palms on Oxford",
+    "venue": "Palms on Oxford, 124 Oxford St",
+    "suburb": "Darlinghurst",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 22.09,
+    "price_text": "$22.09 to $32.59 (Eventbrite)",
+    "time": "8:00pm to 5:00am",
+    "includes": [],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-palms-tickets-2005563051074",
+    "featured": false,
+    "blurb": "A late-running gay club night on Oxford Street."
+  },
+  {
+    "slug": "oxford-art-factory-one-last-dance-nye",
+    "name": "NYE'27 Sydney: One Last Dance",
+    "venue": "Oxford Art Factory, 46 Oxford St",
+    "suburb": "Darlinghurst",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 27.78,
+    "price_text": "$27.78 to $86.02 (Eventbrite)",
+    "time": "9:00pm to 4:00am",
+    "includes": [
+      "2000s throwbacks to current hits"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/nye27-sydney-one-last-dance-tickets-2005740471744",
+    "featured": false,
+    "blurb": "A throwback-to-current-hits dance party at the Oxford Street live venue."
+  },
+  {
+    "slug": "musketeers-bollywood-nye-oxford-art-factory",
+    "name": "NYE with Musketeers: Bollywood New Year's Eve Party",
+    "venue": "Oxford Art Factory, 46 Oxford St",
+    "suburb": "Darlinghurst",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 33.08,
+    "price_text": "$33.08 to $75.43 (Eventbrite)",
+    "time": "9:00pm to 6:00am",
+    "includes": [
+      "Bollywood DJs"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/nye-with-musketeers-biggest-bollywood-new-years-eve-party-in-sydney-tickets-2004067810770",
+    "featured": false,
+    "blurb": "A Bollywood club night billed as a fireworks after-party."
+  },
+  {
+    "slug": "cliff-dive-nye",
+    "name": "New Year's Eve Party at The Cliff Dive",
+    "venue": "The Cliff Dive, Basement, 18 Oxford St",
+    "suburb": "Darlinghurst",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 26.79,
+    "price_text": "$26.79 to $83.61 (Eventbrite)",
+    "time": "8:00pm to 5:00am",
+    "includes": [
+      "Hip-hop and R&B DJs"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-party-tickets-2006048906280",
+    "featured": false,
+    "blurb": "A hip-hop and R&B club night with DJ Busy, DJ Mo, Moni and Jay Diamond."
+  },
+  {
+    "slug": "below-house-of-bungalow-nye",
+    "name": "NYE at Below, House of Bungalow",
+    "venue": "House of Bungalow, 65-67 Foveaux St",
+    "suburb": "Surry Hills",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 33.08,
+    "price_text": "$33.08 to $43.66 (Eventbrite)",
+    "time": "9:00pm to 3:00am",
+    "includes": [
+      "Two DJs: R&B, hip-hop, house and throwbacks"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com/e/nye-at-below-tickets-2005721645434",
+    "featured": false,
+    "blurb": "A basement dance floor party under Foveaux Street running until 3am."
+  },
+  {
+    "slug": "eternal-nye-kinselas",
+    "name": "Eternal New Years 2026/27 at Kinselas",
+    "venue": "Kinselas Hotel, 383 Bourke St",
+    "suburb": "Darlinghurst",
+    "area": "Inner City",
+    "categories": [
+      "party"
+    ],
+    "price_from": 22.22,
+    "price_text": "$22.22 to $28.47 (Eventbrite)",
+    "time": "9:00pm to 3:00am",
+    "includes": [],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/eternal-new-years-202627-tickets-2004794949662",
+    "featured": false,
+    "blurb": "A club night from the Eternal crew at Kinselas on Taylor Square."
+  },
+  {
+    "slug": "jashan-bollywood-nye-the-flynn",
+    "name": "Jashan 2027: Bollywood NYE Party at The Flynn",
+    "venue": "The Flynn, 2A Bligh St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "party"
+    ],
+    "price_from": 38.37,
+    "price_text": "$38.37 to $2,119.01 (Eventbrite)",
+    "time": "8:00pm to 4:00am",
+    "includes": [
+      "Bollywood music",
+      "NYE countdown"
+    ],
+    "fireworks": "Midnight fireworks (live view billed)",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/jashan-2027-sydneys-biggest-bollywood-nye-party-with-live-fireworks-tickets-2002760506588",
+    "featured": false,
+    "blurb": "A Bollywood party in a CBD bar with a midnight countdown."
+  },
+  {
+    "slug": "loft-red-room-nye",
+    "name": "Red Room NYE at LOFT",
+    "venue": "LOFT, 3 Lime St, King Street Wharf",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "party"
+    ],
+    "price_from": 38.4,
+    "price_text": "From $38.40",
+    "time": "9:30pm to 3:00am",
+    "includes": [
+      "Red Room party takeover"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://bungalow8sydney.com.au/events/red-room-new-years-eve/",
+    "featured": false,
+    "blurb": "The Red Room party series takes over the LOFT bar at King Street Wharf."
+  },
+  {
+    "slug": "bungalow-8-nye",
+    "name": "New Year's Eve at Bungalow 8",
+    "venue": "Bungalow 8, King Street Wharf",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "party"
+    ],
+    "price_from": 34.7,
+    "price_text": "Entry from $34.70 (first release, drink on arrival); $120pp package; $50 on the door",
+    "time": "Package 7:00pm to 10:00pm; later entry from 9:00pm",
+    "includes": [
+      "Free-flowing sparkling, wine and beer 7pm to 10pm (package)",
+      "Six-piece canapés (package)",
+      "Live DJs"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://bungalow8sydney.com.au/events/new-years-eve/",
+    "featured": false,
+    "blurb": "A waterfront bar party with a sunset drinks package or later entry with a glass of bubbles."
+  },
+  {
+    "slug": "cargo-bar-nye",
+    "name": "New Year's Eve at Cargo Bar",
+    "venue": "Cargo Bar, King Street Wharf",
+    "suburb": "Darling Harbour",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry 11am to 8pm; Main Bar early bird $40, final release $50; Lounge Bar package $149pp; VIP booths $3,500",
+    "time": "From 11:00am; DJ from 6:00pm; booths to 3:00am",
+    "includes": [
+      "Two levels of parties",
+      "Lounge Bar package with three-hour premium drinks and canapés"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://cargobar.com.au/events/nye/",
+    "featured": false,
+    "blurb": "A two-level waterfront bar with free daytime entry and a ticketed party from 8pm."
+  },
+  {
+    "slug": "sports-bar-star-seattle-sound-nye",
+    "name": "NYE Live at Sports Bar with Seattle Sound",
+    "venue": "Sports Bar, The Star (Rock Lily Pyrmont, 80 Pyrmont St)",
+    "suburb": "Pyrmont",
+    "area": "Darling Harbour & Barangaroo",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free (registration on Eventbrite)",
+    "time": "9:30pm to 3:00am",
+    "includes": [
+      "Live band Seattle Sound"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/seattle-sound-live-at-sports-bar-nye-tickets-2003690786079",
+    "featured": false,
+    "blurb": "A free live-music night with the band Seattle Sound in The Star's Sports Bar."
+  },
+  {
+    "slug": "mantra-bollywood-nye-the-international",
+    "name": "MANTRA NYE Edition: Bollywood & Beyond Rooftop Party",
+    "venue": "Panorama Bar, The International, 25 Martin Pl",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 38.37,
+    "price_text": "$38.37 to $96.61 (Eventbrite)",
+    "time": "9:00pm to 3:00am",
+    "includes": [
+      "Bollywood and Afrohouse DJs"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/mantra-nye-edition-bollywood-beyond-sydney-rooftop-party-tickets-2005077728461",
+    "featured": false,
+    "blurb": "A Bollywood and Afrohouse party on the rooftop Panorama Bar at 25 Martin Place."
+  },
+  {
+    "slug": "joji-roaring-20s-nye",
+    "name": "Roaring 20s New Year's Eve at Jōji",
+    "venue": "Jōji, Level 5, 388 George St",
+    "suburb": "Sydney CBD",
+    "area": "Sydney CBD",
+    "categories": [
+      "party",
+      "dining",
+      "rooftop"
+    ],
+    "price_from": 88,
+    "price_text": "Party tickets from $88",
+    "time": "Pre-party dinner 4:00pm to 7:15pm; dine and dance from 9:30pm; party 10:00pm to 4:00am",
+    "includes": [
+      "Roaring 20s themed party",
+      "Dinner options"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/events/ahNzfnNldmVucm9vbXMtc2VjdXJlchwLEg9uaWdodGxvb3BfVmVudWUYgIDume6IsgsM",
+    "featured": false,
+    "blurb": "A Roaring 20s themed party with dinner sittings and a late party running to 4am."
+  },
+  {
+    "slug": "north-bondi-fish-nye",
+    "name": "New Year's Eve at North Bondi Fish",
+    "venue": "North Bondi Fish, 120 Ramsgate Ave",
+    "suburb": "North Bondi",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "dining",
+      "beach"
+    ],
+    "price_from": 225,
+    "price_text": "$225 per person",
+    "time": "From 8:00pm (venue open until 1:00am)",
+    "includes": [
+      "Snacks and a glass of Veuve Clicquot on arrival",
+      "Four-course dinner with lobster, caviar and scallops",
+      "DJs through the night",
+      "Table reserved for the evening"
+    ],
+    "fireworks": "No harbour fireworks view",
+    "age": "Check with venue",
+    "url": "https://book.meandu.app/northbondifish/experiences/nbf-new-years-eve?partySize=2&date=2026-12-31&time=20%3A00",
+    "featured": false,
+    "blurb": "A four-course seafood dinner with DJs at the north end of Bondi Beach."
+  },
+  {
+    "slug": "saltys-bondi-nye",
+    "name": "NYE By The Beach at Salty's",
+    "venue": "Salty's, 108 Campbell Parade",
+    "suburb": "Bondi Beach",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "party",
+      "beach"
+    ],
+    "price_from": null,
+    "price_text": "Walk-ins welcome; bottomless packages available (prices not listed)",
+    "time": "All day until 2:00am",
+    "includes": [
+      "DJs and live sax",
+      "Bottomless packages all day",
+      "Walk-ins welcome"
+    ],
+    "fireworks": "No harbour fireworks view",
+    "age": "Check with venue",
+    "url": "https://saltysbondi.com.au/whats-on/nye/",
+    "featured": false,
+    "blurb": "An all-day beachfront bar session on Campbell Parade running until 2am."
+  },
+  {
+    "slug": "locals-lawn-bondi-nye",
+    "name": "Locals Lawn NYE Family Zone",
+    "venue": "Bondi Beach Park, south end between the Skate Park and Icebergs, Queen Elizabeth Dr",
+    "suburb": "Bondi Beach",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "family",
+      "beach"
+    ],
+    "price_from": 0,
+    "price_text": "Free, ticket required (ballot, Waverley locals)",
+    "time": "6:00pm to 9:30pm",
+    "includes": [
+      "Family-friendly entertainment",
+      "Roaming performers",
+      "Food and drink",
+      "Space to watch the 9pm fireworks"
+    ],
+    "fireworks": "9pm fireworks",
+    "age": "All ages",
+    "url": "https://events.humanitix.com/locals-lawn-nye",
+    "featured": false,
+    "blurb": "A free, ticketed family zone on the Bondi Beach Park lawn for Waverley locals, finishing after the 9pm fireworks."
+  },
+  {
+    "slug": "monica-rooftop-paddington-nye",
+    "name": "New Year's Eve at Monica Rooftop ft. Running Touch",
+    "venue": "Monica Rooftop, 25hours Hotel The Olympia, Level 5, 1 Oxford St",
+    "suburb": "Paddington",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": null,
+    "price_text": "Ticket prices on Eventbrite; bottomless beverage add-on and VIP Fire Pit Corner available",
+    "time": "8:00pm to 1:00am",
+    "includes": [
+      "Cocktail on arrival",
+      "Roaming canapés",
+      "Champagne toast at midnight",
+      "Running Touch with DJs Molly Roberts and Lazar"
+    ],
+    "fireworks": "Not stated",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-2026-at-monica-rooftop-sydney-ft-running-touch-tickets-2004002671938",
+    "featured": false,
+    "blurb": "A rooftop party on Oxford Street with Running Touch headlining."
+  },
+  {
+    "slug": "coogee-legion-level-1-nye",
+    "name": "New Years Level 1 at Coogee Legion Club",
+    "venue": "Coogee Legion Club, 200 Arden St (Level 1)",
+    "suburb": "Coogee",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "dining"
+    ],
+    "price_from": 135,
+    "price_text": "$135 per person",
+    "time": "6:00pm to 1:00am",
+    "includes": [
+      "Three-course meal",
+      "Live music from the Burton Brothers",
+      "Fireworks view"
+    ],
+    "fireworks": "Fireworks view (per listing)",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/new-years-level-1",
+    "featured": false,
+    "blurb": "A three-course dinner with a live band at the Coogee Legion Club across from the beach."
+  },
+  {
+    "slug": "coogee-legion-the-pier-nye",
+    "name": "New Years Pier at Coogee Legion Club",
+    "venue": "The Pier, Level 2, Coogee Legion Club, 200 Arden St",
+    "suburb": "Coogee",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets via Humanitix (price not listed)",
+    "time": "6:00pm to 1:00am",
+    "includes": [
+      "Canapés",
+      "Substantial fork food",
+      "Cheese platter",
+      "DJ Lara Luv"
+    ],
+    "fireworks": "Fireworks view (per listing)",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/new-years-pier",
+    "featured": false,
+    "blurb": "A canapé and DJ party on the Coogee Legion Club's upper level."
+  },
+  {
+    "slug": "coogee-sparkles-nye",
+    "name": "Coogee Sparkles",
+    "venue": "Goldstein Reserve and Coogee Beach",
+    "suburb": "Coogee",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "family",
+      "beach",
+      "vantage"
+    ],
+    "price_from": 0,
+    "price_text": "Free",
+    "time": "Roving entertainment 2:00pm to 8:00pm; fireworks 9:00pm",
+    "includes": [
+      "Roving entertainment along the beach and in Goldstein Reserve",
+      "15-minute fireworks display"
+    ],
+    "fireworks": "9pm fireworks from the north end of Coogee Beach (no midnight fireworks)",
+    "age": "All ages",
+    "url": "https://www.randwick.nsw.gov.au/community/whats-on/major-events/coogee-sparkles",
+    "featured": false,
+    "blurb": "Randwick Council's free beachside fireworks at 9pm, launched from the north end of Coogee Beach."
+  },
+  {
+    "slug": "mckell-park-free-vantage",
+    "name": "McKell Park free vantage point",
+    "venue": "McKell Park, Darling Point Rd",
+    "suburb": "Darling Point",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "Midday to 12:30am",
+    "includes": [
+      "Up to 1,000 people",
+      "No alcohol (including BYO)",
+      "Bag checks on entry"
+    ],
+    "fireworks": "Good city and Harbour Bridge views; partial fireworks views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/mckell-park",
+    "featured": false,
+    "blurb": "A free Woollahra Council foreshore viewing area in Darling Point, first come first served."
+  },
+  {
+    "slug": "yarranabbe-park-free-vantage",
+    "name": "Yarranabbe Park free vantage point",
+    "venue": "Yarranabbe Park, New Beach Rd",
+    "suburb": "Darling Point",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "3:00pm to 12:30am",
+    "includes": [
+      "Up to 10,000 people",
+      "No alcohol (including BYO)",
+      "Bag checks on entry"
+    ],
+    "fireworks": "Limited city and Harbour Bridge views; partial fireworks views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/yarranabbe-park",
+    "featured": false,
+    "blurb": "A free Woollahra Council foreshore viewing area in Darling Point, first come first served."
+  },
+  {
+    "slug": "duff-reserve-free-vantage",
+    "name": "Duff Reserve free vantage point",
+    "venue": "Duff Reserve, Wolseley Rd",
+    "suburb": "Point Piper",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "Midday to 12:30am",
+    "includes": [
+      "Up to 100 people",
+      "No alcohol (including BYO)",
+      "Bag checks on entry"
+    ],
+    "fireworks": "Limited city and Harbour Bridge views; partial fireworks views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/duff-reserve",
+    "featured": false,
+    "blurb": "A free Woollahra Council foreshore viewing area in Point Piper, first come first served."
+  },
+  {
+    "slug": "murray-rose-pool-free-vantage",
+    "name": "Murray Rose Pool and Blackburn Gardens free vantage point",
+    "venue": "Murray Rose Pool and Blackburn Gardens, New South Head Rd",
+    "suburb": "Double Bay",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "3:00pm to 12:30am",
+    "includes": [
+      "Up to 1,000 people",
+      "No alcohol (including BYO)",
+      "Bag checks on entry"
+    ],
+    "fireworks": "Limited city and Harbour Bridge views; partial fireworks views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/murray-rose-pool-and-blackburn-gardens",
+    "featured": false,
+    "blurb": "A free Woollahra Council foreshore viewing area in Double Bay, first come first served."
+  },
+  {
+    "slug": "dumaresq-reserve-free-vantage",
+    "name": "Dumaresq Reserve free vantage point",
+    "venue": "Dumaresq Reserve, Dumaresq Rd",
+    "suburb": "Rose Bay",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "3:00pm to 12:30am",
+    "includes": [
+      "Up to 250 people",
+      "No alcohol (including BYO)",
+      "Bag checks on entry"
+    ],
+    "fireworks": "Good city and Harbour Bridge views; partial fireworks views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/dumeresq-reserve",
+    "featured": false,
+    "blurb": "A free Woollahra Council foreshore viewing area in Rose Bay, first come first served."
+  },
+  {
+    "slug": "rose-bay-foreshore-free-vantage",
+    "name": "Rose Bay Foreshore free vantage point",
+    "venue": "Rose Bay Foreshore (near Percival Park), enter from end of Caledonia Rd",
+    "suburb": "Rose Bay",
+    "area": "Eastern Suburbs",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "3:00pm to 12:30am",
+    "includes": [
+      "Up to 1,500 people",
+      "No alcohol (including BYO)",
+      "Bag checks on entry"
+    ],
+    "fireworks": "Distant city and limited Harbour Bridge views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/rose-bay-foreshore",
+    "featured": false,
+    "blurb": "A free Woollahra Council foreshore viewing area in Rose Bay, first come first served."
+  },
+  {
+    "slug": "bathers-pavilion-balmoral-nye",
+    "name": "New Year's Eve at Bathers' Pavilion",
+    "venue": "Bathers' Pavilion, 4 The Esplanade, Balmoral Beach",
+    "suburb": "Mosman",
+    "area": "North Shore",
+    "categories": [
+      "dining",
+      "fine-dining",
+      "beach"
+    ],
+    "price_from": 200,
+    "price_text": "Restaurant $340 adult, $220 kids; Bistro $220 adult, $150 kids; Upstairs $200 (+10% service charge)",
+    "time": "Check with venue",
+    "includes": [
+      "Champagne on arrival",
+      "Restaurant: six-course degustation by Aaron Ward and live music",
+      "Bistro: three-course choice menu plus snacks",
+      "Upstairs: three-course shared menu",
+      "Entertainment"
+    ],
+    "fireworks": "No harbour fireworks view stated",
+    "age": "All ages (kids pricing available)",
+    "url": "https://www.batherspavilion.com.au/new-years-eve-2026/",
+    "featured": false,
+    "blurb": "Three NYE dining options across the restaurant, bistro and upstairs at the Balmoral Beach pavilion."
+  },
+  {
+    "slug": "view-sydney-lbs-buffet-nye",
+    "name": "NYE Buffet Dinner at LB's Restaurant, View Sydney",
+    "venue": "LB's Restaurant, View Sydney, 17 Blue St",
+    "suburb": "North Sydney",
+    "area": "North Shore",
+    "categories": [
+      "dining",
+      "harbour",
+      "family"
+    ],
+    "price_from": 345,
+    "price_text": "Adult $690; child (6-12) $345; under 5 free (sold out)",
+    "time": "6:30pm to 12:30am",
+    "includes": [
+      "Buffet dinner",
+      "Premium beverage package",
+      "DJ entertainment",
+      "Harbour views",
+      "Access to Soirée on Deck 17 from 10pm (18+)"
+    ],
+    "fireworks": "Harbour views",
+    "age": "All ages (Deck 17 Soirée 18+)",
+    "url": "https://www.eventbrite.com.au/e/1998165081548",
+    "featured": false,
+    "blurb": "A seated indoor buffet with a drinks package at View Sydney, with later access to the Deck 17 party; listed as sold out."
+  },
+  {
+    "slug": "north-sydney-olympic-pool-nye-party",
+    "name": "North Sydney New Year's Pool Party",
+    "venue": "North Sydney Olympic Pool, Alfred St South",
+    "suburb": "Milsons Point",
+    "area": "North Shore",
+    "categories": [
+      "family",
+      "harbour",
+      "vantage"
+    ],
+    "price_from": 125,
+    "price_text": "Adult $250; child (3-15) $125; under 3 free (sold out)",
+    "time": "6:00pm to 12:30am",
+    "includes": [
+      "Swimming",
+      "Pool inflatables",
+      "Entertainment",
+      "Food and drinks for purchase",
+      "Alcohol-free"
+    ],
+    "fireworks": "9pm and midnight harbour fireworks",
+    "age": "All ages",
+    "url": "https://tickets.iwannaticket.com.au/event/the-north-sydney-new-years-pool-party-pc3fya",
+    "featured": false,
+    "blurb": "An alcohol-free family pool party beside the Harbour Bridge for 1,000 ticket holders; listed as sold out."
+  },
+  {
+    "slug": "upper-bradfield-park-free-vantage",
+    "name": "Upper Bradfield Park free vantage point",
+    "venue": "Upper Bradfield Park, entry via Alfred St near Fitzroy St",
+    "suburb": "Milsons Point",
+    "area": "North Shore",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "9:00am to 12:30am",
+    "includes": [
+      "Up to 6,400 people (usually full by 3pm)",
+      "No alcohol (including BYO)"
+    ],
+    "fireworks": "Harbour Bridge and Opera House views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/upper-bradfield-park",
+    "featured": false,
+    "blurb": "A free North Sydney Council viewing area at Milsons Point."
+  },
+  {
+    "slug": "mary-booth-reserve-free-vantage",
+    "name": "Mary Booth Reserve free vantage point",
+    "venue": "Mary Booth Reserve, Fitzroy St (entry via Bradfield Park)",
+    "suburb": "Milsons Point",
+    "area": "North Shore",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "9:00am to 12:30am",
+    "includes": [
+      "Up to 2,500 people (usually full by 2pm)",
+      "No alcohol (including BYO)"
+    ],
+    "fireworks": "Harbour Bridge and Opera House views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/mary-booth-reserve",
+    "featured": false,
+    "blurb": "A free North Sydney Council viewing area at Milsons Point."
+  },
+  {
+    "slug": "lavender-bay-parklands-free-vantage",
+    "name": "Lavender Bay Parklands free vantage point",
+    "venue": "Lavender Bay Parklands, Harbourview Cres",
+    "suburb": "Lavender Bay",
+    "area": "North Shore",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "9:00am to 12:30am",
+    "includes": [
+      "Up to 3,000 people (usually full by 3pm)",
+      "No alcohol (including BYO)"
+    ],
+    "fireworks": "Western side of the Harbour Bridge",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/lavender-bay-parklands",
+    "featured": false,
+    "blurb": "A free North Sydney Council viewing area at Lavender Bay."
+  },
+  {
+    "slug": "stanley-manly-wharf-nye",
+    "name": "NYE Dining Room at Stanley Manly Wharf",
+    "venue": "Stanley, Manly Wharf",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "dining",
+      "harbour"
+    ],
+    "price_from": 250,
+    "price_text": "$250 per person (NYE lunch also available)",
+    "time": "Bookings from 6:00pm",
+    "includes": [
+      "Louis Roederer Champagne on arrival",
+      "Cantonese menu with oysters and Oscietra caviar",
+      "Signature dim sum",
+      "Moreton Bay Bug spring rolls"
+    ],
+    "fireworks": "9pm Manly Cove fireworks",
+    "age": "Check with venue",
+    "url": "https://book.meandu.app/stanley-manly-wharf?partySize=2&date=2026-12-31&time=18%3A00",
+    "featured": false,
+    "blurb": "A Cantonese set menu on Manly Wharf timed around the 9pm fireworks."
+  },
+  {
+    "slug": "felons-manly-nye",
+    "name": "New Year's Eve at Felons Manly",
+    "venue": "Felons Brewing Co., Manly Wharf",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "dining",
+      "party",
+      "harbour"
+    ],
+    "price_from": null,
+    "price_text": "Packages: Pontoon, Indoors or Outdoors (prices not listed)",
+    "time": "Pontoon from 12 noon; indoors from 6:00pm; outdoors from 7:00pm",
+    "includes": [
+      "Pontoon: bean bags, 3-hour beverage package, seafood platter",
+      "Indoors: 3-course feast, arrival drink, DJs",
+      "Outdoors: 3-course set menu and arrival drink"
+    ],
+    "fireworks": "9pm Manly Cove fireworks",
+    "age": "Check with venue",
+    "url": "https://book.meandu.app/felons-manly?date=2026-12-31&time=18%3A00",
+    "featured": false,
+    "blurb": "Three package options at the Manly Wharf brewpub, including a floating pontoon."
+  },
+  {
+    "slug": "cibaria-55-north-manly-nye",
+    "name": "New Year's Eve at Cibaria Manly and 55 North",
+    "venue": "Cibaria Manly and 55 North Bar",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 95,
+    "price_text": "From 8pm sharing menu: $240 adult, $95 child under 12; earlier seatings à la carte",
+    "time": "Lunch and first dinner seating (2 hours); 8:00pm to 11:30pm sharing menu; 55 North open until 11:30pm",
+    "includes": [
+      "Curated sharing menu from 8pm",
+      "55 North: DJs and Cocktaileria (walk-in only)"
+    ],
+    "fireworks": "Not stated",
+    "age": "All ages (kids pricing available)",
+    "url": "https://sevn.ly/xHKtfcxE",
+    "featured": false,
+    "blurb": "An Italian sharing menu from 8pm with DJs upstairs at 55 North."
+  },
+  {
+    "slug": "garfish-manly-nye",
+    "name": "Garfish Manly New Year's Eve Waterfront Dinner",
+    "venue": "Garfish Manly, 39 East Esplanade",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "dining",
+      "harbour",
+      "family"
+    ],
+    "price_from": 79,
+    "price_text": "Early Dinner $160 adult, $79 kids; The Main Event $280",
+    "time": "Early Dinner from 5:00pm; The Main Event from 6:30pm",
+    "includes": [
+      "Early Dinner: two courses and arrival cocktail or mocktail",
+      "Main Event: five-course degustation",
+      "DJ through to the countdown"
+    ],
+    "fireworks": "9pm Manly Cove fireworks (watch from your seat at The Main Event)",
+    "age": "All ages (kids menu at Early Dinner)",
+    "url": "https://sevn.ly/x1P8mBhq",
+    "featured": false,
+    "blurb": "A seafood restaurant on East Esplanade with an early family seating and a later degustation."
+  },
+  {
+    "slug": "4-pines-brew-pub-manly-nye",
+    "name": "New Year's Eve at 4 Pines Brew Pub Manly",
+    "venue": "4 Pines Brew Pub, Manly Wharf (East Esplanade)",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "party",
+      "harbour"
+    ],
+    "price_from": 149,
+    "price_text": "$149 per person (limited tickets)",
+    "time": "6:30pm to 1:00am",
+    "includes": [
+      "Bottomless beer, wine, sparkling and ginger beer 6:30pm to 9:30pm",
+      "Canapés and lighter bites",
+      "Live music 6:30pm to 12:30am"
+    ],
+    "fireworks": "9pm fireworks from the balcony",
+    "age": "Check with venue",
+    "url": "https://sevn.ly/xC9JMDuK",
+    "featured": false,
+    "blurb": "A ticketed brewpub party with a three-hour drinks package and balcony fireworks views."
+  },
+  {
+    "slug": "bonsai-4-pines-manly-nye",
+    "name": "New Year's Eve Party at Bonsai by 4 Pines",
+    "venue": "Bonsai by 4 Pines, Manly",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "No entry fee",
+    "time": "Open from 5:00pm; party 6:30pm to 1:00am",
+    "includes": [
+      "DJ set by The Knob Twisters from 7pm",
+      "Sake, cocktails and izakaya share plates (purchase)"
+    ],
+    "fireworks": "Not stated",
+    "age": "Check with venue",
+    "url": "https://sevn.ly/xc0CTpue",
+    "featured": false,
+    "blurb": "A free-entry izakaya bar party in Manly with DJs into the new year."
+  },
+  {
+    "slug": "boilerhouse-q-station-nye",
+    "name": "New Year's Eve at Boilerhouse Kitchen & Bar",
+    "venue": "Boilerhouse, Q Station, 1 North Head Scenic Dr",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "À la carte, set menu or NYE specials; After Party ticketed",
+    "time": "Dinner 5:30pm to 10:30pm; After Party from 9:30pm",
+    "includes": [
+      "NYE dinner menu options",
+      "Optional ticketed After Party with live DJ at the Hospital Precinct (18+)"
+    ],
+    "fireworks": "Midnight fireworks from the After Party",
+    "age": "Dinner all ages; After Party 18+",
+    "url": "https://qstation.com.au/event/new-years-eve-dinner-manly/",
+    "featured": false,
+    "blurb": "A harbourside dinner at Q Station's restaurant with an optional after party up the hill."
+  },
+  {
+    "slug": "manly-skiff-club-nye",
+    "name": "New Year's Eve at Manly 16ft Skiff Club",
+    "venue": "Manly 16ft Skiff Sailing Club, cnr East Esplanade and Stuart St",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "party",
+      "harbour"
+    ],
+    "price_from": 199,
+    "price_text": "Members $199; non-members $209",
+    "time": "From 6:00pm",
+    "includes": [],
+    "fireworks": "9pm Manly Cove fireworks",
+    "age": "Check with venue",
+    "url": "https://hellomanly.com.au/listing/manly-16ft-skiff-club/",
+    "featured": false,
+    "blurb": "A ticketed party at the sailing club on Manly Cove."
+  },
+  {
+    "slug": "buckettys-brookvale-nye",
+    "name": "NYE at Bucketty's",
+    "venue": "Bucketty's Brewing Co.",
+    "suburb": "Brookvale",
+    "area": "Northern Beaches",
+    "categories": [
+      "party"
+    ],
+    "price_from": 60,
+    "price_text": "$60 adult",
+    "time": "From 6:00pm",
+    "includes": [],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.buckettys.com.au/event/35d519fd-1ead-4eb0-9bd1-06c8cbf9af39",
+    "featured": false,
+    "blurb": "A ticketed brewery party in Brookvale."
+  },
+  {
+    "slug": "7th-day-brewery-nye-house-party",
+    "name": "NYE House Party at 7th Day Brewery",
+    "venue": "7th Day Brewery, Unit 14/9 Powells Rd",
+    "suburb": "Brookvale",
+    "area": "Northern Beaches",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets via Humanitix (price not listed)",
+    "time": "8:00pm to 2:00am",
+    "includes": [
+      "Back-to-back DJs Animalistic, MINIBARU and Solfa",
+      "Free house drink before 9pm for RSVPs"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/nye-house-party",
+    "featured": false,
+    "blurb": "A DJ night in a Brookvale brewery running to 2am."
+  },
+  {
+    "slug": "surfboat-brewery-nye-dance-party",
+    "name": "New Years Eve Dance Party at Surfboat Brewery",
+    "venue": "Surfboat Brewery, 14 Jubilee Ave",
+    "suburb": "Warriewood",
+    "area": "Northern Beaches",
+    "categories": [
+      "party"
+    ],
+    "price_from": null,
+    "price_text": "Tickets via Humanitix (price not listed; no refunds)",
+    "time": "7:30pm to 12:30am",
+    "includes": [],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/new-years-eve-dance-party-4fmkbffp",
+    "featured": false,
+    "blurb": "A ticketed dance party at a Warriewood brewery."
+  },
+  {
+    "slug": "elvina-avalon-nye-white-party",
+    "name": "New Year's Eve White Party at Elvina",
+    "venue": "Elvina, Level One, 50 Old Barrenjoey Rd",
+    "suburb": "Avalon Beach",
+    "area": "Northern Beaches",
+    "categories": [
+      "party"
+    ],
+    "price_from": 20,
+    "price_text": "$20 online, $25 on the door",
+    "time": "From 6:00pm (open until 1:00am)",
+    "includes": [
+      "Margarita on arrival",
+      "Two DJs including a surprise guest",
+      "Sparkling tower at midnight",
+      "Best-dressed prize (white dress code)"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://elvina.com.au/",
+    "featured": false,
+    "blurb": "A white dress-code party at a Mediterranean bar in Avalon Village."
+  },
+  {
+    "slug": "manly-cove-family-fireworks-nye",
+    "name": "Manly New Year's Eve Family Fireworks",
+    "venue": "Manly Cove, East and West Esplanade Reserves",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "family",
+      "vantage",
+      "beach"
+    ],
+    "price_from": 0,
+    "price_text": "Free",
+    "time": "Fireworks 9:00pm",
+    "includes": [
+      "9pm fireworks over Manly Cove"
+    ],
+    "fireworks": "9pm fireworks over Manly Cove",
+    "age": "All ages",
+    "url": "https://www.engagenorthernbeaches.com.au/details/new-years-eve-manly-manly-a148",
+    "featured": false,
+    "blurb": "Free 9pm fireworks over Manly Cove, presented by Manly Wharf with Northern Beaches Council."
+  },
+  {
+    "slug": "bayview-family-fireworks-nye",
+    "name": "Bayview New Year's Eve Family Fireworks",
+    "venue": "Pittwater foreshore",
+    "suburb": "Bayview",
+    "area": "Northern Beaches",
+    "categories": [
+      "family",
+      "vantage"
+    ],
+    "price_from": 0,
+    "price_text": "Free",
+    "time": "Fireworks 9:00pm and midnight",
+    "includes": [
+      "Fireworks at 9pm and midnight"
+    ],
+    "fireworks": "9pm and midnight fireworks over Pittwater",
+    "age": "All ages",
+    "url": "https://beachescovered.com.au/events-gigs-music/new-years-eve-family-fireworks-bayview-2026",
+    "featured": false,
+    "blurb": "Free council fireworks over Pittwater at 9pm and midnight."
+  },
+  {
+    "slug": "frenchs-forest-family-fireworks-nye",
+    "name": "Frenchs Forest New Year's Eve Family Fireworks",
+    "venue": "Lionel Watts Reserve, Blackbutts Rd",
+    "suburb": "Frenchs Forest",
+    "area": "Northern Beaches",
+    "categories": [
+      "family",
+      "vantage"
+    ],
+    "price_from": 0,
+    "price_text": "Free",
+    "time": "Fireworks 9:00pm",
+    "includes": [
+      "9pm fireworks launched from Frenchs Forest Showground"
+    ],
+    "fireworks": "9pm local fireworks",
+    "age": "All ages",
+    "url": "https://beachescovered.com.au/events-gigs-music/new-years-eve-family-fireworks-frenchs-forest-2026",
+    "featured": false,
+    "blurb": "Free 9pm council fireworks viewed from Lionel Watts Reserve."
+  },
+  {
+    "slug": "dee-why-beach-family-nye",
+    "name": "Dee Why Beach New Year's Eve Family Celebration",
+    "venue": "Dee Why Beach",
+    "suburb": "Dee Why",
+    "area": "Northern Beaches",
+    "categories": [
+      "family",
+      "beach"
+    ],
+    "price_from": 0,
+    "price_text": "Free",
+    "time": "5:00pm to 9:00pm",
+    "includes": [
+      "Live music",
+      "Giant illuminated puppets",
+      "Silent disco",
+      "Stilt walkers, karaoke van and face painting"
+    ],
+    "fireworks": "Not stated",
+    "age": "All ages",
+    "url": "https://www.northernbeaches.nsw.gov.au/things-to-do/whats-on/new-years-eve-dee-why",
+    "featured": false,
+    "blurb": "A free early-evening family program on Dee Why Beach."
+  },
+  {
+    "slug": "north-head-manly-free-vantage",
+    "name": "North Head free vantage point",
+    "venue": "North Head, Sydney Harbour National Park",
+    "suburb": "Manly",
+    "area": "Northern Beaches",
+    "categories": [
+      "vantage",
+      "harbour"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "5:00pm to 12:30am",
+    "includes": [
+      "Up to 2,000 people",
+      "1.8km walk from entrance gate (no vehicle access)",
+      "No alcohol (including BYO)"
+    ],
+    "fireworks": "Partial fireworks views",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/north-head",
+    "featured": false,
+    "blurb": "A free NPWS headland viewing area at North Head with partial views of the fireworks."
+  },
+  {
+    "slug": "cronulla-rsl-80s-flashback-nye",
+    "name": "NYE Party: Dinner, Dancing & 80s Flashback",
+    "venue": "Cronulla RSL, 38 Gerrale St",
+    "suburb": "Cronulla",
+    "area": "Southern Sydney",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 160,
+    "price_text": "$160 per adult",
+    "time": "7:00pm to 12:30am",
+    "includes": [
+      "Five-course dinner",
+      "Four-hour beverage package",
+      "Live entertainment from 80s Flashback"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://www.cronullarsl.com.au/special-events/nye-party",
+    "featured": false,
+    "blurb": "Cronulla RSL serves a five-course dinner with a four-hour drinks package and an 80s cover band through to the countdown."
+  },
+  {
+    "slug": "fior-gymea-nye-lunch-party",
+    "name": "NYE Lunch Party at FIOR",
+    "venue": "FIOR, 752-756 Kingsway",
+    "suburb": "Gymea",
+    "area": "Southern Sydney",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 149,
+    "price_text": "$149 per person",
+    "time": "Sittings from 12:30pm",
+    "includes": [
+      "Shared set menu of FIOR signature dishes",
+      "Bottomless Chandon and FIOR Spritz",
+      "2-hour wine and beer package",
+      "Roaming tiramisu trolley",
+      "Live music"
+    ],
+    "fireworks": "No direct view",
+    "age": "All ages",
+    "url": "https://www.fiorrestaurant.com.au/nye",
+    "featured": false,
+    "blurb": "Gymea Italian restaurant FIOR runs a daytime NYE long lunch with a shared set menu, bottomless drinks and live music."
+  },
+  {
+    "slug": "noa-cronulla-nye",
+    "name": "NYE Long Lunch and Evening at NOA",
+    "venue": "NOA, Unit 1, 8-18 Kingsway",
+    "suburb": "Cronulla",
+    "area": "Southern Sydney",
+    "categories": [
+      "dining",
+      "family"
+    ],
+    "price_from": 145,
+    "price_text": "Long lunch $145pp (three courses); evening 7-course set menu $185pp; kids menu $25",
+    "time": "Lunch and dinner sittings",
+    "includes": [
+      "Three-course long lunch or 7-course dinner set menu",
+      "Kids set menu available"
+    ],
+    "fireworks": "No direct view",
+    "age": "All ages",
+    "url": "https://www.noarestaurant.com.au/noa-celebrates",
+    "featured": false,
+    "blurb": "NOA in Cronulla offers a three-course NYE long lunch and a seven-course evening set menu, with a kids menu at both."
+  },
+  {
+    "slug": "st-george-sailing-club-midnight-electric-nye",
+    "name": "The Midnight Electric: NYE 2026",
+    "venue": "St George Sailing Club, 2 Riverside Dr",
+    "suburb": "Sans Souci",
+    "area": "Southern Sydney",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 169,
+    "price_text": "$169 members, $179 non-members, $250 VIP",
+    "time": "6:30pm to 1:00am",
+    "includes": [
+      "Canapés",
+      "DJs and live music",
+      "80s theme",
+      "VIP: reserved seating, dedicated waitstaff and exclusive menu"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.trybooking.com/au/event/1662023",
+    "featured": false,
+    "blurb": "St George Sailing Club hosts an 80s-themed overwater NYE party with canapés, DJs and live music on the Georges River."
+  },
+  {
+    "slug": "sharks-leagues-nye-cocktail-party",
+    "name": "NYE Cocktail Party at Sharks Leagues",
+    "venue": "Sharks Leagues Club",
+    "suburb": "Woolooware",
+    "area": "Southern Sydney",
+    "categories": [
+      "party",
+      "vantage"
+    ],
+    "price_from": null,
+    "price_text": "Check with venue",
+    "time": "7:00pm to 1:00am",
+    "includes": [
+      "Three hours of drinks",
+      "Canapés",
+      "Live saxophone",
+      "DJs"
+    ],
+    "fireworks": "Views of the city fireworks",
+    "age": "Check with venue",
+    "url": "https://www.eventfinda.com.au/2026/nye-sharks-leagues-deck-party/sydney/woolooware",
+    "featured": false,
+    "blurb": "The reopened Sharks Leagues Club holds its first NYE cocktail party with three hours of drinks, canapés and DJs."
+  },
+  {
+    "slug": "sharks-leagues-nye-deck-party",
+    "name": "NYE Deck Party at Sharks Leagues",
+    "venue": "The Deck, Sharks Leagues Club",
+    "suburb": "Woolooware",
+    "area": "Southern Sydney",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry",
+    "time": "Check with venue",
+    "includes": [
+      "DJs",
+      "Dancefloor",
+      "Open-air waterfront deck"
+    ],
+    "fireworks": "Check with venue",
+    "age": "Check with venue",
+    "url": "https://sharksleagues.com.au/whats-on/",
+    "featured": false,
+    "blurb": "A free-entry open-air party on the Sharks Leagues deck with DJs and a dancefloor by the water."
+  },
+  {
+    "slug": "sealevel-cronulla-nye",
+    "name": "NYE by the Water at Sealevel",
+    "venue": "Sealevel, 2 Kingsway",
+    "suburb": "Cronulla",
+    "area": "Southern Sydney",
+    "categories": [
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "Check with venue",
+    "time": "Early seatings 5:30pm or 6:00pm; degustation from 8:30pm until 12:30am",
+    "includes": [
+      "Early: two-course, three-course or seafood platters",
+      "Late: degustation dinner with optional matched wines"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://sealevel.com.au/",
+    "featured": false,
+    "blurb": "Sealevel offers early NYE seatings with set menus or seafood platters, then a degustation dinner from 8:30pm."
+  },
+  {
+    "slug": "bobbys-cronulla-nye",
+    "name": "NYE at Bobbys",
+    "venue": "Bobbys",
+    "suburb": "Cronulla",
+    "area": "Southern Sydney",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 195,
+    "price_text": "Early sitting $195pp; late sitting $230pp",
+    "time": "Early 5:00pm to 8:00pm; late 8:00pm to 12:30am",
+    "includes": [
+      "Three-course set menu",
+      "Glass of Perrier Jouët on arrival",
+      "Live DJs",
+      "Access to Meadow's NYE party"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://bobbyscronulla.com.au/",
+    "featured": false,
+    "blurb": "Beachfront Bobbys runs two NYE sittings with a three-course set menu, champagne on arrival and DJs."
+  },
+  {
+    "slug": "meadow-cronulla-nye-party",
+    "name": "Meadow NYE Party",
+    "venue": "Meadow, Shop 7, 2-6 Cronulla St",
+    "suburb": "Cronulla",
+    "area": "Southern Sydney",
+    "categories": [
+      "party"
+    ],
+    "price_from": 40,
+    "price_text": "$40pp",
+    "time": "6:00pm to 2:00am",
+    "includes": [
+      "Complimentary drinks for the first hour",
+      "Roaming canapés",
+      "Live DJs and performers"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/events/meadowmusicroom",
+    "featured": false,
+    "blurb": "Cronulla bar Meadow throws a $40 NYE party with an hour of free drinks, canapés and DJs until 2am."
+  },
+  {
+    "slug": "jensens-kareela-nye",
+    "name": "NYE Lunch and Dinner at Jensens",
+    "venue": "Jensens",
+    "suburb": "Kareela",
+    "area": "Southern Sydney",
+    "categories": [
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "À la carte",
+    "time": "Lunch and dinner; live music 7:30pm to 12:30am",
+    "includes": [
+      "Full à la carte menu",
+      "Evening food and cocktail specials",
+      "Live music from This Is Prototype"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://jensensrestaurant.com.au/",
+    "featured": false,
+    "blurb": "Jensens opens on NYE for the first time, serving à la carte with live music into the countdown."
+  },
+  {
+    "slug": "retro-cronulla-nye",
+    "name": "Retro Through the Eras NYE",
+    "venue": "Retro, 1 McDonald St",
+    "suburb": "Cronulla",
+    "area": "Southern Sydney",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 99,
+    "price_text": "$99pp set menu or à la carte; bottomless add-ons $65 (90 min) or $85 (3 hrs) by day, $100 (3 hrs) evening",
+    "time": "From 12:00pm; evening set menu from 8:00pm",
+    "includes": [
+      "Champagne cocktail on arrival (evening set menu)",
+      "DJ",
+      "LED dancer",
+      "Complimentary Jell-O and frozen Margarita shots"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.retrocronulla.com.au/",
+    "featured": false,
+    "blurb": "Retro near Cronulla Beach runs NYE from midday with set menus, bottomless options and a decades-themed party at night."
+  },
+  {
+    "slug": "prince-hotel-kirrawee-midnight-rodeo-nye",
+    "name": "Midnight Rodeo NYE at The Prince",
+    "venue": "The Prince Hotel, 533-541 Princes Hwy",
+    "suburb": "Kirrawee",
+    "area": "Southern Sydney",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 80,
+    "price_text": "Premium package $120pp; drinks-only package $80pp",
+    "time": "From 7:00pm; drinks packages 7:00pm to 10:00pm",
+    "includes": [
+      "Live country music 7pm to 9pm then DJ",
+      "Four-course shared menu (premium)",
+      "3-hour drinks package",
+      "Country-themed photobooth"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/theprincehotel/new-years-eve-4928991673565184",
+    "featured": false,
+    "blurb": "The Prince Hotel holds a country-themed NYE with live music, a DJ and food-and-drink packages."
+  },
+  {
+    "slug": "botanical-highfield-gatsby-nye",
+    "name": "Great Gatsby NYE at The Botanical",
+    "venue": "The Botanical at Highfield, 22-24 MacKay St",
+    "suburb": "Caringbah",
+    "area": "Southern Sydney",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 150,
+    "price_text": "$150pp",
+    "time": "7:00pm to 2:00am",
+    "includes": [
+      "5-course shared menu",
+      "4-hour drinks package (7pm to 11pm)",
+      "Live DJ",
+      "Photobooth"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/highfield/new-years-eve-5263905070366720",
+    "featured": false,
+    "blurb": "The Botanical at Highfield hosts a 1920s-themed NYE with a five-course shared menu, drinks package and DJ."
+  },
+  {
+    "slug": "tradies-caringbah-kids-nye-disco",
+    "name": "Tradies Caringbah Kids New Year's Eve Disco",
+    "venue": "Tradies Caringbah, 28-30 Banksia Rd",
+    "suburb": "Caringbah",
+    "area": "Southern Sydney",
+    "categories": [
+      "family",
+      "vantage"
+    ],
+    "price_from": 40,
+    "price_text": "$40 per child",
+    "time": "6:00pm to 9:00pm",
+    "includes": [
+      "Kids meal and drink",
+      "Ice cream",
+      "Disco and Play Space access",
+      "Games, balloon twisting and karaoke"
+    ],
+    "fireworks": "Views of the 9pm Sydney fireworks and skyline",
+    "age": "Children 3 to 12",
+    "url": "https://events.humanitix.com/tradies-caringbah-kids-new-years-eve-disco",
+    "featured": false,
+    "blurb": "A kids' NYE disco at Tradies Caringbah with a meal, games and views of the 9pm fireworks while parents dine nearby."
+  },
+  {
+    "slug": "ramsgate-rsl-mr-james-band-nye",
+    "name": "Mr James Band: New Year's Eve 2026",
+    "venue": "Ramsgate RSL Auditorium",
+    "suburb": "Sans Souci",
+    "area": "Southern Sydney",
+    "categories": [
+      "party"
+    ],
+    "price_from": 10,
+    "price_text": "$10pp",
+    "time": "7:30pm to 12:15am",
+    "includes": [
+      "Five-piece band playing 1950s to 1980s rock and roll, swing and dance hits"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.ramsgatersl.com.au/event/mr-james-band-new-years-eve-2026/2026-12-31/",
+    "featured": false,
+    "blurb": "Ramsgate RSL's auditorium hosts a five-piece band playing classic rock and roll and dance hits for the countdown."
+  },
+  {
+    "slug": "illawong-fireworks-nye",
+    "name": "New Year's Eve Illawong Fireworks",
+    "venue": "Blaxland Oval, 1 Blaxland Dr",
+    "suburb": "Illawong",
+    "area": "Southern Sydney",
+    "categories": [
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free",
+    "time": "9:00pm fireworks (about 15 minutes)",
+    "includes": [
+      "Family fireworks display",
+      "Bring a picnic"
+    ],
+    "fireworks": "Local 9pm fireworks",
+    "age": "All ages",
+    "url": "https://www.sutherlandshire.nsw.gov.au/play-and-explore/whats-on/nye-illawong-fireworks",
+    "featured": false,
+    "blurb": "Sutherland Shire Council runs a free 15-minute 9pm fireworks display at Blaxland Oval."
+  },
+  {
+    "slug": "dry-dock-balmain-nye",
+    "name": "New Year's Eve at The Dry Dock",
+    "venue": "The Dry Dock Public House and Dining Room, 22 Cameron St",
+    "suburb": "Balmain",
+    "area": "Inner West",
+    "categories": [
+      "dining",
+      "party"
+    ],
+    "price_from": 195,
+    "price_text": "$195pp",
+    "time": "Sittings from 5:00pm (last 9:30pm); DJs from 6:00pm; open until 2:00am",
+    "includes": [
+      "Five-course sharing menu",
+      "Glass of Lallier Champagne or Asahi Super Dry on arrival",
+      "DJs"
+    ],
+    "fireworks": "Walk across the road to Mort Bay Park for the midnight fireworks",
+    "age": "Check with venue",
+    "url": "https://www.sevenrooms.com/experiences/thedrydock/nye-2026-6375408682254336",
+    "featured": false,
+    "blurb": "Balmain pub The Dry Dock serves a five-course sharing feast with DJs until 2am, across the road from Mort Bay Park."
+  },
+  {
+    "slug": "duke-of-enmore-nye-rock-n-roll",
+    "name": "New Year's Eve at The Duke",
+    "venue": "The Duke of Enmore, 148 Enmore Rd",
+    "suburb": "Enmore",
+    "area": "Inner West",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry (RSVP recommended)",
+    "time": "Doors 4:00pm until late",
+    "includes": [
+      "Live bands: Large Mirage, Necko, The Jam Sandwiches"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://events.humanitix.com/new-year-s-eve-at-the-duke",
+    "featured": false,
+    "blurb": "The Duke of Enmore keeps NYE free with a rock line-up headlined by Large Mirage."
+  },
+  {
+    "slug": "little-pleasure-party-nye-pleasure-club",
+    "name": "Little Pleasure Party: NYE at Pleasure Club",
+    "venue": "Pleasure Club, 6 Wilson St",
+    "suburb": "Newtown",
+    "area": "Inner West",
+    "categories": [
+      "party"
+    ],
+    "price_from": 25,
+    "price_text": "$25 early bird (arrive before 7pm) to $50 final release; limited door tickets $55",
+    "time": "7:00pm to 4:00am",
+    "includes": [
+      "DeepFaith live and DJ line-up",
+      "$15 cocktails 5pm to 7pm"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://events.humanitix.com/little-pleasure-party-nye-at-pleasure-club",
+    "featured": false,
+    "blurb": "Newtown basement bar Pleasure Club teams up with little music party for a club night running to 4am."
+  },
+  {
+    "slug": "stonewall-newtown-nye-masquerade",
+    "name": "Stonewall NYE Masquerade Party",
+    "venue": "Stonewall Newtown, 157 King St",
+    "suburb": "Newtown",
+    "area": "Inner West",
+    "categories": [
+      "party"
+    ],
+    "price_from": 20,
+    "price_text": "$30 general; $20 Stonewall cardholders",
+    "time": "8:00pm to 3:00am",
+    "includes": [
+      "Mask and a Long Island Tea",
+      "DJs",
+      "Drag shows",
+      "Fireworks on the screens"
+    ],
+    "fireworks": "Fireworks shown on screens",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/stonewall-nye-masquerade-party",
+    "featured": false,
+    "blurb": "Stonewall Newtown holds a black-and-gold masquerade with DJs, drag shows and the fireworks on screen."
+  },
+  {
+    "slug": "marrickville-tennis-club-nye",
+    "name": "New Years Eve @MTC",
+    "venue": "Marrickville Hardcourt Tennis Club, 33 Centennial St",
+    "suburb": "Marrickville",
+    "area": "Inner West",
+    "categories": [
+      "party",
+      "family"
+    ],
+    "price_from": 50,
+    "price_text": "$50 per person; 12 and under free",
+    "time": "3:00pm to 2:00am",
+    "includes": [
+      "Free court hire from 4pm (BYO racquets and balls)",
+      "Live entertainment and DJs from 5pm",
+      "The Chameleons live funk from 7:30pm"
+    ],
+    "fireworks": "No direct view",
+    "age": "All ages",
+    "url": "https://events.humanitix.com/new-years-eve-mtc",
+    "featured": false,
+    "blurb": "A family-friendly NYE at the Marrickville tennis club with free court hire, DJs and a live funk band."
+  },
+  {
+    "slug": "conscious-nye-flourmill-newtown",
+    "name": "Conscious New Years Eve: Connect, Dance & Celebrate",
+    "venue": "FlourMill Space, 106/3 Gladstone St",
+    "suburb": "Newtown",
+    "area": "Inner West",
+    "categories": [
+      "party"
+    ],
+    "price_from": 99,
+    "price_text": "$99",
+    "time": "7:00pm to 12:30am",
+    "includes": [
+      "Guided connection exercises",
+      "Ecstatic dance session",
+      "Healthy snacks",
+      "Midnight group meditation"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/conscious-new-years-eve-connect-dance-celebrate-tickets-2005491282412",
+    "featured": false,
+    "blurb": "A drug- and alcohol-free NYE in Newtown with guided connection activities, ecstatic dance and a midnight meditation."
+  },
+  {
+    "slug": "polish-club-ashfield-1920s-nye",
+    "name": "New Year's Eve Celebrations 1920's Style",
+    "venue": "Polish Club Ashfield, 182 Liverpool Rd",
+    "suburb": "Ashfield",
+    "area": "Inner West",
+    "categories": [
+      "dining",
+      "party",
+      "family"
+    ],
+    "price_from": 99,
+    "price_text": "Members $99 adult / $45 child (Eventbrite); non-members $105 adult / $50 child (Eventbrite); higher at the door",
+    "time": "Doors 6:30pm, 7:00pm start, until 2:00am",
+    "includes": [
+      "3-course menu by Sto Lat Restaurant",
+      "Complimentary arrival house beverage",
+      "Julie Accordion and DJ Carl Betley",
+      "Best-dressed prizes and raffles"
+    ],
+    "fireworks": "No direct view",
+    "age": "All ages (child tickets 12 and under)",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-celebrations-1920s-style-at-the-polish-club-ashfield-tickets-2005521246034",
+    "featured": false,
+    "blurb": "The Polish Club Ashfield hosts a 1920s-themed NYE dinner with a three-course menu, accordion sets and a DJ."
+  },
+  {
+    "slug": "wests-ashfield-fame-nye-party",
+    "name": "FAME NYE Party",
+    "venue": "The Lounge, Level 2, Wests Ashfield",
+    "suburb": "Ashfield",
+    "area": "Inner West",
+    "categories": [
+      "party"
+    ],
+    "price_from": 25,
+    "price_text": "Members $25; visitors $30",
+    "time": "8:30pm to 1:00am",
+    "includes": [
+      "80s and 90s classics with Nick Skitz and DJ Sam Boutros"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://westsashfield.com.au/events/fame-nye-party/",
+    "featured": false,
+    "blurb": "Wests Ashfield counts down to 2027 with an 80s and 90s party featuring Nick Skitz."
+  },
+  {
+    "slug": "club-five-dock-rsl-elvis-nye",
+    "name": "New Year's Eve with an Elvis Tribute",
+    "venue": "Club Five Dock RSL, 66 Great North Rd",
+    "suburb": "Five Dock",
+    "area": "Inner West",
+    "categories": [
+      "dining",
+      "party",
+      "family"
+    ],
+    "price_from": 110,
+    "price_text": "$110",
+    "time": "7:00pm to 1:00am",
+    "includes": [
+      "Seafood buffet",
+      "Elvis tribute show"
+    ],
+    "fireworks": "No direct view",
+    "age": "All ages",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-with-an-elvis-tribute-tickets-2005067841890",
+    "featured": false,
+    "blurb": "Club Five Dock RSL pairs a seafood buffet with an Elvis tribute act for NYE."
+  },
+  {
+    "slug": "mort-bay-park-free-vantage",
+    "name": "Mort Bay Park (free vantage point)",
+    "venue": "Mort Bay Park, Cameron Street",
+    "suburb": "Birchgrove",
+    "area": "Inner West",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "8am to 1:30am",
+    "includes": [
+      "No ticket required",
+      "BYO alcohol allowed",
+      "Accessible",
+      "Toilets",
+      "Capacity about 3,000"
+    ],
+    "fireworks": "Direct views of the western side of the Harbour Bridge",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/mort-bay-park",
+    "featured": false,
+    "blurb": "A free, non-ticketed Inner West Council harbourside park in Birchgrove with views of the western side of the Harbour Bridge."
+  },
+  {
+    "slug": "elkington-park-free-vantage",
+    "name": "Elkington Park (free vantage point)",
+    "venue": "Elkington Park, Glassop Street",
+    "suburb": "Balmain",
+    "area": "Inner West",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "8am to 1:30am",
+    "includes": [
+      "No ticket required",
+      "BYO alcohol allowed",
+      "Accessible",
+      "Toilets",
+      "Capacity about 3,000"
+    ],
+    "fireworks": "Views to the western side of the Harbour Bridge",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/elkington-park",
+    "featured": false,
+    "blurb": "A free, non-ticketed Inner West Council harbourside park in Balmain with views of the western side of the Harbour Bridge."
+  },
+  {
+    "slug": "simmons-point-free-vantage",
+    "name": "Simmons Point (free vantage point)",
+    "venue": "Simmons Point, Simmons Street",
+    "suburb": "Balmain East",
+    "area": "Inner West",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "10am to 1:30am",
+    "includes": [
+      "No ticket required",
+      "BYO alcohol allowed",
+      "Accessible",
+      "Capacity about 300"
+    ],
+    "fireworks": "Views of the western side of the Harbour Bridge",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/simmons-point",
+    "featured": false,
+    "blurb": "A free, non-ticketed Inner West Council harbourside park in Balmain East with views of the western side of the Harbour Bridge."
+  },
+  {
+    "slug": "thornton-park-free-vantage",
+    "name": "Thornton Park (free vantage point)",
+    "venue": "Thornton Park, Darling Street",
+    "suburb": "Balmain East",
+    "area": "Inner West",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "3:30pm to 1:30am",
+    "includes": [
+      "No ticket required",
+      "BYO alcohol allowed",
+      "Accessible",
+      "Capacity about 1,000"
+    ],
+    "fireworks": "Excellent views of the western side of the Harbour Bridge",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/thornton-park",
+    "featured": false,
+    "blurb": "A free, non-ticketed Inner West Council harbourside park in Balmain East with views of the western side of the Harbour Bridge."
+  },
+  {
+    "slug": "birchgrove-park-free-vantage",
+    "name": "Birchgrove Park (free vantage point)",
+    "venue": "Birchgrove Park, Grove Street",
+    "suburb": "Birchgrove",
+    "area": "Inner West",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "8am to 1:30am",
+    "includes": [
+      "No ticket required",
+      "BYO alcohol allowed",
+      "Accessible",
+      "Toilets",
+      "Capacity about 5,000"
+    ],
+    "fireworks": "Good views of the western side of the Harbour Bridge",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/birchgrove-park",
+    "featured": false,
+    "blurb": "A free, non-ticketed Inner West Council harbourside park in Birchgrove with views of the western side of the Harbour Bridge."
+  },
+  {
+    "slug": "yurulbin-park-free-vantage",
+    "name": "Yurulbin Park (free vantage point)",
+    "venue": "Yurulbin Park, Louisa Road",
+    "suburb": "Birchgrove",
+    "area": "Inner West",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "8am to 1:30am",
+    "includes": [
+      "No ticket required",
+      "BYO alcohol allowed",
+      "Accessible",
+      "Toilets",
+      "Capacity about 200"
+    ],
+    "fireworks": "Views of the western side of the Harbour Bridge",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/yurulbin-park",
+    "featured": false,
+    "blurb": "A free, non-ticketed Inner West Council harbourside park in Birchgrove with views of the western side of the Harbour Bridge."
+  },
+  {
+    "slug": "illoura-reserve-free-vantage",
+    "name": "Illoura Reserve (free vantage point)",
+    "venue": "Illoura Reserve, Darling Street",
+    "suburb": "Balmain East",
+    "area": "Inner West",
+    "categories": [
+      "vantage",
+      "harbour",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free, no ticket required",
+    "time": "8am to 1:30am",
+    "includes": [
+      "No ticket required",
+      "BYO alcohol allowed",
+      "Accessible",
+      "Toilets",
+      "Capacity about 2,850"
+    ],
+    "fireworks": "Good views of the western side of the Harbour Bridge",
+    "age": "All ages",
+    "url": "https://www.sydneynewyearseve.com/vantage-points/illoura-reserve",
+    "featured": false,
+    "blurb": "A free, non-ticketed Inner West Council harbourside park in Balmain East with views of the western side of the Harbour Bridge."
+  },
+  {
+    "slug": "parramatta-park-nye-concert-fireworks",
+    "name": "New Year's Eve in Parramatta Park",
+    "venue": "Parramatta Park (The Crescent, The Paddock and Family stages)",
+    "suburb": "Parramatta",
+    "area": "Western Sydney",
+    "categories": [
+      "family",
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free (wristband needed for The Crescent Stage)",
+    "time": "Gates 3:30pm; entertainment from 5pm; fireworks 9pm",
+    "includes": [
+      "The Cat Empire, Baker Boy, Zindzi & The Zillionaires",
+      "Family stage and rides (rides extra)",
+      "Food trucks and bars"
+    ],
+    "fireworks": "9pm fireworks over Parramatta Park",
+    "age": "All ages",
+    "url": "https://atparramatta.com/nye",
+    "featured": false,
+    "blurb": "City of Parramatta's free NYE concert in Parramatta Park, headlined by The Cat Empire and finishing with 9pm fireworks."
+  },
+  {
+    "slug": "panthers-penrith-nye-fireworks-carnival",
+    "name": "NYE Firework Carnival at Panthers Penrith",
+    "venue": "The Backyard, Panthers Penrith, 83 Mulgoa Rd",
+    "suburb": "Penrith",
+    "area": "Western Sydney",
+    "categories": [
+      "family",
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry; carnival rides extra",
+    "time": "4:00pm until early; fireworks 9pm and midnight",
+    "includes": [
+      "Carnival rides, games, showbags and food trucks",
+      "Endless Summer 8pm to midnight",
+      "Bandcamp at Squires",
+      "DJ midnight to 3am"
+    ],
+    "fireworks": "Fireworks at 9pm and midnight",
+    "age": "All ages; under 18s must leave by 1am",
+    "url": "https://penrith.panthers.com.au/event/new-years-eve/",
+    "featured": false,
+    "blurb": "Panthers Penrith runs a free NYE carnival with live bands and two fireworks displays at 9pm and midnight."
+  },
+  {
+    "slug": "fairfield-illuminate-nye",
+    "name": "Illuminate NYE",
+    "venue": "Fairfield Showground, 443 Smithfield Rd",
+    "suburb": "Prairiewood",
+    "area": "Western Sydney",
+    "categories": [
+      "family"
+    ],
+    "price_from": 5,
+    "price_text": "$5",
+    "time": "5:00pm to 10:00pm",
+    "includes": [
+      "DJ stage with lights and lasers",
+      "Carnival games and rides",
+      "Face painting",
+      "Food stalls"
+    ],
+    "fireworks": "Fireworks display",
+    "age": "All ages",
+    "url": "https://www.fairfieldcity.nsw.gov.au/Whats-on/Major-Events/Illuminate-NYE",
+    "featured": false,
+    "blurb": "Fairfield City Council's alcohol-free family NYE at Fairfield Showground with rides, live entertainment and fireworks."
+  },
+  {
+    "slug": "campbelltown-koshigaya-park-nye",
+    "name": "New Year's Eve in Campbelltown",
+    "venue": "Koshigaya Park, Camden Rd",
+    "suburb": "Campbelltown",
+    "area": "Western Sydney",
+    "categories": [
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free",
+    "time": "7:00pm to midnight",
+    "includes": [
+      "Live bands",
+      "Carnival rides",
+      "Free face painting and photobooth",
+      "Food stalls"
+    ],
+    "fireworks": "Fireworks at 9pm and midnight",
+    "age": "All ages",
+    "url": "https://www.campbelltown.nsw.gov.au/Whats-On/New-Years-Eve",
+    "featured": false,
+    "blurb": "Campbelltown's free NYE at Koshigaya Park with bands, rides and fireworks at 9pm and midnight."
+  },
+  {
+    "slug": "liverpool-woodward-park-nye",
+    "name": "Liverpool New Year's Eve at Woodward Park",
+    "venue": "Woodward Park",
+    "suburb": "Liverpool",
+    "area": "Western Sydney",
+    "categories": [
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free",
+    "time": "5:00pm to 10:00pm",
+    "includes": [
+      "Carnival rides including dodgem cars",
+      "Food stalls"
+    ],
+    "fireworks": "9pm fireworks",
+    "age": "All ages",
+    "url": "https://www.liverpool.nsw.gov.au/community/major-events/nye",
+    "featured": false,
+    "blurb": "Liverpool City Council's free family NYE at Woodward Park with carnival rides and a 9pm fireworks display."
+  },
+  {
+    "slug": "bella-live-will-sparks-nye",
+    "name": "Bella Live NYE presents Will Sparks",
+    "venue": "Bella Live, Bella Vista Hotel, 13-15 Lexington Dr",
+    "suburb": "Bella Vista",
+    "area": "Western Sydney",
+    "categories": [
+      "party"
+    ],
+    "price_from": 42,
+    "price_text": "From about $42 (Eventbrite, incl. fees); table options higher",
+    "time": "DJs from 9:00pm",
+    "includes": [
+      "Will Sparks live",
+      "DJs"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/bella-live-nye-presents-will-sparks-tickets-2001094450369",
+    "featured": false,
+    "blurb": "Bella Vista Hotel brings in Aussie dance DJ Will Sparks for its NYE countdown in the Hills."
+  },
+  {
+    "slug": "nye-royal-ball-parra-villa",
+    "name": "NYE Royal Ball: Welcome 2027",
+    "venue": "Parra Villa Function Lounge, 42 Campbell St",
+    "suburb": "Parramatta",
+    "area": "Western Sydney",
+    "categories": [
+      "party",
+      "dining",
+      "family"
+    ],
+    "price_from": 60,
+    "price_text": "$60 to $90",
+    "time": "8:00pm to 1:00am",
+    "includes": [
+      "Bollywood DJ",
+      "4-course dinner",
+      "Unlimited beer, wine and soft drinks (BYO spirits)",
+      "Dance performers",
+      "Fireworks on big screen",
+      "Free parking"
+    ],
+    "fireworks": "Fireworks shown on big screen",
+    "age": "All ages",
+    "url": "https://www.eventbrite.com.au/e/nye-royal-ball-welcome-2027-tickets-2005321093372",
+    "featured": false,
+    "blurb": "A family Bollywood NYE ball in Parramatta with a four-course dinner, drinks and dance performances."
+  },
+  {
+    "slug": "krazy-kiya-re-nye-aura-parramatta",
+    "name": "Krazy Kiya Re: NYE 27",
+    "venue": "Aura Nights, 29 Phillip St",
+    "suburb": "Parramatta",
+    "area": "Western Sydney",
+    "categories": [
+      "party"
+    ],
+    "price_from": 38,
+    "price_text": "About $38 (Eventbrite, incl. fees)",
+    "time": "9:30pm until late",
+    "includes": [
+      "DJ Jash",
+      "Bollywood and Punjabi hits",
+      "Fireworks on the big screen"
+    ],
+    "fireworks": "Fireworks shown on big screens",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/krazy-kiya-re-nye-27-parramatta-tickets-2005204632033",
+    "featured": false,
+    "blurb": "A Bollywood and Punjabi NYE club night at Aura Nights in Parramatta with DJ Jash."
+  },
+  {
+    "slug": "kingswood-sports-club-nye",
+    "name": "New Years Eve at Kingswood Sports Club",
+    "venue": "Kingswood Sports Club, 2 Santley Cres",
+    "suburb": "Kingswood",
+    "area": "Western Sydney",
+    "categories": [
+      "party",
+      "family"
+    ],
+    "price_from": 0,
+    "price_text": "Free (book a spot)",
+    "time": "10:00am to 11:30pm; happy hour 3pm to 6pm",
+    "includes": [
+      "Live DJ",
+      "Happy hour and drink specials"
+    ],
+    "fireworks": "No direct view",
+    "age": "Under 18 with parent or guardian",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-tickets-2003381339516",
+    "featured": false,
+    "blurb": "Kingswood Sports Club near Penrith offers free NYE entry with a live DJ and drink specials."
+  },
+  {
+    "slug": "penrith-hotel-motel-karaoke-nye",
+    "name": "New Year's Eve 2026: Karaoke & DJ Party",
+    "venue": "Penrith Hotel Motel, 303 High St",
+    "suburb": "Penrith",
+    "area": "Western Sydney",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free entry",
+    "time": "9:00pm to 1:00am",
+    "includes": [
+      "Karaoke",
+      "DJ Buzz AU"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/new-years-eve-2026-karaoke-dj-party-penrith-tickets-2006064605236",
+    "featured": false,
+    "blurb": "A free karaoke and DJ party at the Penrith Hotel Motel from 9pm."
+  },
+  {
+    "slug": "st-marys-diggers-80s-nye-countdown",
+    "name": "Soundproofed: The Big 80's NYE Countdown",
+    "venue": "St Marys Diggers Club, Cnr Hall St and Mamre Rd",
+    "suburb": "St Marys",
+    "area": "Western Sydney",
+    "categories": [
+      "party"
+    ],
+    "price_from": 0,
+    "price_text": "Free ticket",
+    "time": "Doors 8:30pm; show 9:00pm to 12:30am",
+    "includes": [
+      "80s cover show by Soundproofed"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/soundproofed-the-big-80-s-nye-countdown",
+    "featured": false,
+    "blurb": "St Marys Diggers hosts a free 80s rewind show for the countdown."
+  },
+  {
+    "slug": "oran-park-hotel-brown-sugar-nye",
+    "name": "NYE with Brown Sugar",
+    "venue": "Jinja Rooftop, Oran Park Hotel, 81 Central Ave",
+    "suburb": "Oran Park",
+    "area": "Western Sydney",
+    "categories": [
+      "party",
+      "rooftop"
+    ],
+    "price_from": 69,
+    "price_text": "About $69 (Eventbrite, incl. fees)",
+    "time": "From 6:00pm to 1:00am",
+    "includes": [
+      "Brown Sugar live R&B and soul band",
+      "Local DJs"
+    ],
+    "fireworks": "No direct view",
+    "age": "18+",
+    "url": "https://www.eventbrite.com.au/e/nye-with-brown-sugar-tickets-2004002575650",
+    "featured": false,
+    "blurb": "R&B and soul band Brown Sugar plays the Jinja Rooftop at Oran Park Hotel on NYE."
+  },
+  {
+    "slug": "midnight-mehfil-bollywood-nye-windsor",
+    "name": "Midnight Mehfil: Bollywood NYE Party 2027",
+    "venue": "Red Bridge Cafe & Restaurant, 37 Macquarie St",
+    "suburb": "Windsor",
+    "area": "Western Sydney",
+    "categories": [
+      "party",
+      "dining"
+    ],
+    "price_from": 125,
+    "price_text": "$125 cocktail-style entry; VIP table for 4 $600; VVIP table for 4 $640",
+    "time": "7:00pm to 1:00am",
+    "includes": [
+      "Welcome drink",
+      "Self-serve Indian buffet",
+      "DJ Sasha and DJ Sonu"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://events.humanitix.com/windsor-grand-bollywood-new-year-s-eve-2027",
+    "featured": false,
+    "blurb": "A Bollywood NYE party in Windsor with an Indian buffet, welcome drink and two DJs."
+  },
+  {
+    "slug": "viet-pho-yagoona-nye-countdown",
+    "name": "2027 New Year's Eve Countdown",
+    "venue": "Việt Phố Entertainment, 2 George St",
+    "suburb": "Yagoona",
+    "area": "Western Sydney",
+    "categories": [
+      "party"
+    ],
+    "price_from": 32,
+    "price_text": "About $32 to $107 (Eventbrite, incl. fees)",
+    "time": "7:30pm to 2:00am",
+    "includes": [
+      "Countdown party"
+    ],
+    "fireworks": "No direct view",
+    "age": "Check with venue",
+    "url": "https://www.eventbrite.com.au/e/2027-new-years-eve-countdown-31122026-tickets-2006053826998",
+    "featured": false,
+    "blurb": "A countdown party at Việt Phố Entertainment in Yagoona running to 2am."
+  },
+  {
+    "slug": "magma-dany-karam-canley-vale-nye",
+    "name": "NYE at Magma by Dany Karam",
+    "venue": "Magma by Dany Karam",
+    "suburb": "Canley Vale",
+    "area": "Western Sydney",
+    "categories": [
+      "dining"
+    ],
+    "price_from": null,
+    "price_text": "À la carte, no minimum spend; NYE add-ons from $240",
+    "time": "Check with venue",
+    "includes": [
+      "Open-fire à la carte menu",
+      "NYE add-ons: caviar tasting, rock lobster thermidor, Wagyu tomahawk"
+    ],
+    "fireworks": "Views of the 9pm and midnight fireworks",
+    "age": "Check with venue",
+    "url": "https://www.magmabydanykaram.com.au/",
+    "featured": false,
+    "blurb": "Magma by Dany Karam serves its open-fire menu à la carte on NYE with optional luxury add-ons."
   }
 ]
