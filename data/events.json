@@ -5983,8 +5983,8 @@
       "cruise",
       "harbour"
     ],
-    "price_from": 901.34,
-    "price_text": "$901.34 (Eventbrite)",
+    "price_from": 850,
+    "price_text": "$850 per person (book direct)",
     "time": "6:30pm to 1:30am",
     "includes": [
       "Sail on a 1942 timber tallship",
@@ -5992,7 +5992,7 @@
     ],
     "fireworks": "Both 9pm & midnight",
     "age": "Check with venue",
-    "url": "https://www.eventbrite.com/e/nye-fireworks-sail-on-tallship-rhona-h-tickets-2004052243207",
+    "url": "https://fareharbor.com/embeds/book/redschooneradventure/items/768916/?ref=metatap-asn&sheet-uuid=256361db-f367-4475-a6d6-da1536ae5d6a&asn=metatap-aud&asn-ref=metatap-asn&full-items=yes&flow=no&button-tags=metatap-asn",
     "featured": false,
     "blurb": "A sail on a classic 1942 timber tallship for both fireworks displays."
   },
