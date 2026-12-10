@@ -76,6 +76,11 @@
       "source": "/events/sydney-showboat-nye-cruise/",
       "destination": "/new-years-eve-cruises-sydney/",
       "permanent": true
+    },
+    {
+      "source": "/events/red-schooner-rhib-farm-cove-nye/",
+      "destination": "/new-years-eve-cruises-sydney/",
+      "permanent": true
     }
   ],
   "headers": [

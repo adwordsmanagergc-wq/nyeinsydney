@@ -5974,28 +5974,6 @@
     "blurb": "An all-inclusive fireworks cruise with open-air decks departing Towns Place Wharf."
   },
   {
-    "slug": "red-schooner-rhib-farm-cove-nye",
-    "name": "NYE Midnight Fireworks on a 4.5m RHIB in Farm Cove",
-    "venue": "4.5m RHIB (Red Schooner Ocean Adventure), Farm Cove",
-    "suburb": "Sydney Harbour",
-    "area": "On the Harbour",
-    "categories": [
-      "cruise",
-      "harbour"
-    ],
-    "price_from": 266.03,
-    "price_text": "$266.03 (Eventbrite)",
-    "time": "10:30pm to 1:00am",
-    "includes": [
-      "Small rigid inflatable boat in Farm Cove"
-    ],
-    "fireworks": "Midnight only",
-    "age": "Check with venue",
-    "url": "https://www.eventbrite.com/e/nye-midnight-fireworks-on-a-45m-rhib-farm-cove-tickets-2004053626344",
-    "featured": false,
-    "blurb": "A small inflatable boat trip to watch the midnight fireworks from Farm Cove."
-  },
-  {
     "slug": "rhona-h-tallship-nye-sail",
     "name": "NYE Fireworks Sail on Tallship Rhona H",
     "venue": "Tallship Rhona H (Red Schooner Ocean Adventure)",
