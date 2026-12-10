@@ -81,6 +81,11 @@
       "source": "/events/red-schooner-rhib-farm-cove-nye/",
       "destination": "/new-years-eve-cruises-sydney/",
       "permanent": true
+    },
+    {
+      "source": "/events/cliff-dive-nye/",
+      "destination": "/new-years-eve-parties-sydney/",
+      "permanent": true
     }
   ],
   "headers": [

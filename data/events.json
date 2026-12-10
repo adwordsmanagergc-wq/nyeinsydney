@@ -6205,27 +6205,6 @@
     "blurb": "A Bollywood club night billed as a fireworks after-party."
   },
   {
-    "slug": "cliff-dive-nye",
-    "name": "New Year's Eve Party at The Cliff Dive",
-    "venue": "The Cliff Dive, Basement, 18 Oxford St",
-    "suburb": "Darlinghurst",
-    "area": "Inner City",
-    "categories": [
-      "party"
-    ],
-    "price_from": 26.79,
-    "price_text": "$26.79 to $83.61 (Eventbrite)",
-    "time": "8:00pm to 5:00am",
-    "includes": [
-      "Hip-hop and R&B DJs"
-    ],
-    "fireworks": "No direct view",
-    "age": "Check with venue",
-    "url": "https://www.eventbrite.com.au/e/new-years-eve-party-tickets-2006048906280",
-    "featured": false,
-    "blurb": "A hip-hop and R&B club night with DJ Busy, DJ Mo, Moni and Jay Diamond."
-  },
-  {
     "slug": "below-house-of-bungalow-nye",
     "name": "NYE at Below, House of Bungalow",
     "venue": "House of Bungalow, 65-67 Foveaux St",
