@@ -58,16 +58,6 @@
       "permanent": true
     },
     {
-      "source": "/events/bungalow-8-nye/",
-      "destination": "/new-years-eve-parties-sydney/",
-      "permanent": true
-    },
-    {
-      "source": "/events/home-the-venue-nye/",
-      "destination": "/new-years-eve-parties-sydney/",
-      "permanent": true
-    },
-    {
       "source": "/events/monica-rooftop-nye/",
       "destination": "/new-years-eve-parties-sydney/",
       "permanent": true
