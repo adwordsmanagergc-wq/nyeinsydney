@@ -1962,32 +1962,6 @@
     "blurb": "A late-night CBD club party playing hits from the 90s to now, with the fireworks shown on screens."
   },
   {
-    "slug": "vagabond-spirit-nye-dinner-cruise",
-    "name": "NYE Dinner Cruise on MV Vagabond Spirit",
-    "venue": "MV Vagabond Spirit (Vagabond Cruises), 37 Bank St",
-    "suburb": "Pyrmont",
-    "area": "On the Harbour",
-    "categories": [
-      "cruise",
-      "harbour",
-      "dining"
-    ],
-    "price_from": 1200,
-    "price_text": "From $1,200",
-    "time": "7:00pm to 1:00am (boarding 6:30pm)",
-    "includes": [
-      "Five-course buffet dinner",
-      "Premium open bar",
-      "DJ and light show",
-      "Allocated indoor seating"
-    ],
-    "fireworks": "Midnight from outdoor decks",
-    "age": "Check with venue",
-    "url": "https://www.vagabond.com.au/sydney-harbour-annual-events/new-years-eve-dinner-cruises/nye-dinner-cruise-mv-spirit",
-    "featured": false,
-    "blurb": "A six-hour catamaran cruise with buffet dinner, open bar and a DJ."
-  },
-  {
     "slug": "caribbean-cat-nye-cruise",
     "name": "NYE Cruise on Caribbean Cat",
     "venue": "Caribbean Cat (Sydney Harbour Days), King Street Wharf",

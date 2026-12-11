@@ -86,6 +86,11 @@
       "source": "/events/cliff-dive-nye/",
       "destination": "/new-years-eve-parties-sydney/",
       "permanent": true
+    },
+    {
+      "source": "/events/vagabond-spirit-nye-dinner-cruise/",
+      "destination": "/new-years-eve-cruises-sydney/",
+      "permanent": true
     }
   ],
   "headers": [
