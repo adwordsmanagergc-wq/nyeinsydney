@@ -91,6 +91,11 @@
       "source": "/events/vagabond-spirit-nye-dinner-cruise/",
       "destination": "/new-years-eve-cruises-sydney/",
       "permanent": true
+    },
+    {
+      "source": "/events/observer-hotel-nye/",
+      "destination": "/new-years-eve-parties-sydney/",
+      "permanent": false
     }
   ],
   "headers": [
